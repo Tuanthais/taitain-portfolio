@@ -1,0 +1,1511 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TAITAIN. — Thai Thanh Tuan | Business, Technology, Product &amp; AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="12a6440cac8432a1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#2F81F7',
+        'cta-blue': '#1574E9',
+        'on-cta-blue': '#070707',
+        'success': '#3FB950',
+        'warning': '#D29922',
+        'light-primary': '#0059BA',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0D71E6',
+        'light-on-primary-container': '#FEFCFF',
+        'light-secondary': '#465E8C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B1C9FE',
+        'light-on-secondary-container': '#3C5482',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#181C23',
+        'light-surface': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FD',
+        'light-surface-container': '#ECEDF8',
+        'light-surface-container-high': '#E6E8F2',
+        'light-surface-container-highest': '#E0E2EC',
+        'light-on-surface': '#181C23',
+        'light-on-surface-variant': '#414754',
+        'light-outline': '#727785',
+        'light-outline-variant': '#C1C6D6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'dark-primary': '#ACC7FF',
+        'dark-on-primary': '#002F68',
+        'dark-primary-container': '#498FFF',
+        'dark-on-primary-container': '#001B42',
+        'dark-secondary': '#AEC7FB',
+        'dark-on-secondary': '#14305B',
+        'dark-secondary-container': '#2E4673',
+        'dark-on-secondary-container': '#9DB5E9',
+        'dark-background': '#10131A',
+        'dark-on-background': '#E0E2EC',
+        'dark-surface': '#10131A',
+        'dark-surface-container-lowest': '#0B0E15',
+        'dark-surface-container-low': '#181C23',
+        'dark-surface-container': '#1D2027',
+        'dark-surface-container-high': '#272A31',
+        'dark-surface-container-highest': '#32353C',
+        'dark-on-surface': '#E0E2EC',
+        'dark-on-surface-variant': '#C1C6D6',
+        'dark-outline': '#8B909F',
+        'dark-outline-variant': '#414754',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.7px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-xs': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- WEBSITE NAVIGATION -->
+    <header class="sticky top-0 z-40 bg-dark-surface border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#home" class="font-display text-title-lg tracking-tight text-dark-on-surface flex items-center gap-gutter-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue rounded-sm">
+          <span data-design-text-token="title-lg">TAITAIN<span class="text-electric-blue">.</span></span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#home" class="font-label text-label-lg text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#about" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#projects" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#ai-automation" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">AI &amp; Automation</span>
+          </a>
+          <a href="#experience" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Experience</span>
+          </a>
+          <a href="#contact" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="showCvToast()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Download CV</span>
+          </button>
+
+          <button type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav" onclick="toggleMobileNav()" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface hover:border-electric-blue">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" aria-label="Mobile Navigation" hidden class="md:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="#home" onclick="toggleMobileNav()" class="font-label text-label-lg text-dark-on-surface py-gutter-xs">Home</a>
+        <a href="#about" onclick="toggleMobileNav()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">About</a>
+        <a href="#projects" onclick="toggleMobileNav()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">Projects</a>
+        <a href="#ai-automation" onclick="toggleMobileNav()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">AI &amp; Automation</a>
+        <a href="#experience" onclick="toggleMobileNav()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">Experience</a>
+        <a href="#contact" onclick="toggleMobileNav()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">Contact</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- SECTION 01 — HERO -->
+      <section id="home" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section md:py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Thai Thanh Tuan (Taitain)</span>
+              <span class="text-dark-outline-variant" aria-hidden="true">·</span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Technology · Business · Product · Delivery · AI &amp; Automation</span>
+            </div>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface text-balance">Bridging Business, Technology &amp; Product.</h1>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">A multidisciplinary professional combining software development, technology consulting, business analysis, product ownership, project delivery, and AI-driven solutions to transform complex challenges into practical digital products.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Explore My Work</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="showCvToast()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-dark-surface-container text-dark-on-surface font-label text-label-lg hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                <span data-design-text-token="label-lg">Download CV</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Editorial Portrait Placeholder -->
+          <div class="lg:col-span-4 bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="aspect-[4/5] rounded-md bg-dark-surface-container-lowest border border-dashed border-dark-outline-variant flex flex-col items-center justify-center p-gutter-lg text-center gap-gutter-sm">
+              <div class="w-16 h-16 rounded-full bg-dark-surface-container flex items-center justify-center text-dark-primary">
+                <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">person</span>
+              </div>
+              <p class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Portrait Placeholder</p>
+              <p class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Replace with Thai Thanh Tuan&#39;s headshot</p>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-xs">
+              <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">TAITAIN.</span>
+              <span class="font-mono text-label-sm text-dark-primary" data-design-text-token="label-sm">IT · MBA · AI</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 02 — BRANDS & ORGANIZATIONS -->
+      <section aria-labelledby="brands-heading" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div class="pt-gutter-xl pb-gutter-xl border-y border-dark-outline-variant">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div>
+              <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Selected Engagements</span>
+              <h2 id="brands-heading" class="font-headline text-headline-md text-dark-on-surface mt-gutter-xs" data-design-text-token="headline-md">Brands &amp; Organizations I&#39;ve Worked With</h2>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+              Replaceable official brand logo slots shown strictly for project experience context, without implying direct client status or endorsement.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-gutter-md">
+            <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <div class="w-full h-10 rounded-sm bg-dark-surface-container flex items-center justify-center px-gutter-sm">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">[LOGO ASSET]</span>
+              </div>
+              <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Abbott</span>
+            </div>
+
+            <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <div class="w-full h-10 rounded-sm bg-dark-surface-container flex items-center justify-center px-gutter-sm">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">[LOGO ASSET]</span>
+              </div>
+              <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Jollibee</span>
+            </div>
+
+            <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <div class="w-full h-10 rounded-sm bg-dark-surface-container flex items-center justify-center px-gutter-sm">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">[LOGO ASSET]</span>
+              </div>
+              <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">La Vie</span>
+            </div>
+
+            <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <div class="w-full h-10 rounded-sm bg-dark-surface-container flex items-center justify-center px-gutter-sm">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">[LOGO ASSET]</span>
+              </div>
+              <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">MM Mega Market Vietnam</span>
+            </div>
+
+            <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <div class="w-full h-10 rounded-sm bg-dark-surface-container flex items-center justify-center px-gutter-sm">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">[LOGO ASSET]</span>
+              </div>
+              <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Hoa Sen</span>
+            </div>
+
+            <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <div class="w-full h-10 rounded-sm bg-dark-surface-container flex items-center justify-center px-gutter-sm">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">[LOGO ASSET]</span>
+              </div>
+              <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Menas</span>
+            </div>
+
+            <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <div class="w-full h-10 rounded-sm bg-dark-surface-container flex items-center justify-center px-gutter-sm">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">[LOGO ASSET]</span>
+              </div>
+              <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Elmich</span>
+            </div>
+
+            <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <div class="w-full h-10 rounded-sm bg-dark-surface-container flex items-center justify-center px-gutter-sm">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">[LOGO ASSET]</span>
+              </div>
+              <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Next Level Apparel</span>
+            </div>
+
+            <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <div class="w-full h-10 rounded-sm bg-dark-surface-container flex items-center justify-center px-gutter-sm">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">[LOGO ASSET]</span>
+              </div>
+              <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Dapharco</span>
+            </div>
+
+            <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center justify-center gap-gutter-xs text-center">
+              <div class="w-full h-10 rounded-sm bg-dark-surface-container flex items-center justify-center px-gutter-sm">
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">[LOGO ASSET]</span>
+              </div>
+              <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Mimone</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 03 — ABOUT ME -->
+      <section id="about" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">About Me</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">Beyond Requirements. Focused on Solutions.</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Starting from software development, my path evolved through technology consulting, system integration, business analysis, product ownership, and project delivery. Today I also apply practical AI workflows and intelligent automation to accelerate discovery, documentation, prototyping, and operational enablement.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg items-stretch">
+            <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-dark-primary" aria-hidden="true">corporate_fare</span>
+              <div>
+                <p class="font-headline text-headline-md text-dark-on-surface tabular-nums" data-design-text-token="headline-md">4 Organizations</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">Experience across software engineering, consulting, and enterprise delivery.</p>
+              </div>
+            </div>
+
+            <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-dark-primary" aria-hidden="true">workspaces</span>
+              <div>
+                <p class="font-headline text-headline-md text-dark-on-surface tabular-nums" data-design-text-token="headline-md">10+ Projects</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">Across system integrations, e-commerce, mobile apps, and AI-enabled workflows.</p>
+              </div>
+            </div>
+
+            <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-dark-primary" aria-hidden="true">workspace_premium</span>
+              <div>
+                <p class="font-headline text-headline-md text-dark-on-surface tabular-nums" data-design-text-token="headline-md">3 Oracle NetSuite Certs</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">Certified across AI Foundations, BI &amp; Reporting, and Financial modules.</p>
+              </div>
+            </div>
+
+            <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-dark-primary" aria-hidden="true">school</span>
+              <div>
+                <p class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">IT &amp; MBA Background</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">Information Technology degree paired with Master of Business Administration studies.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 04 — FIVE PILLARS OF CAPABILITY -->
+      <section aria-labelledby="expertise-heading" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div class="mb-gutter-xl">
+          <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Professional Expertise</span>
+          <h2 id="expertise-heading" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs" data-design-text-token="headline-lg">Five Pillars of Capability</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-6 gap-gutter-lg items-stretch">
+          <!-- Pillar 1 -->
+          <div class="md:col-span-2 bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Technology</span>
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">terminal</span>
+            </div>
+            <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Technical &amp; System Analysis</h3>
+            <ul class="flex flex-wrap gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">API research</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">System research</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Technical feasibility</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Integration analysis</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Root cause analysis</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Database analysis</li>
+            </ul>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="md:col-span-2 bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Business</span>
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">account_tree</span>
+            </div>
+            <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Business Analysis &amp; Consulting</h3>
+            <ul class="flex flex-wrap gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Requirement analysis</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Business process modeling</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Functional specifications</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Business rules</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Solution consulting</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Stakeholder management</li>
+            </ul>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="md:col-span-2 bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Product</span>
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">layers</span>
+            </div>
+            <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Product Ownership</h3>
+            <ul class="flex flex-wrap gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Backlog management</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Feature prioritization</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">MVP definition</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Product improvement</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Business value assessment</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">User experience</li>
+            </ul>
+          </div>
+
+          <!-- Pillar 4 -->
+          <div class="md:col-span-3 bg-dark-surface-container-low rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Project Delivery</span>
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">rocket_launch</span>
+            </div>
+            <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Project Management &amp; Delivery</h3>
+            <ul class="flex flex-wrap gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Project coordination</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Scope management</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Timeline tracking</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Risk and issue management</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">Vendor coordination</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container">UAT and delivery</li>
+            </ul>
+          </div>
+
+          <!-- Pillar 5: AI Enablement & Intelligent Automation (Visually Distinctive) -->
+          <div class="md:col-span-3 bg-dark-surface-container border border-electric-blue rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">AI &amp; Automation</span>
+              <span class="material-symbols-outlined text-title-lg text-electric-blue" aria-hidden="true">auto_awesome</span>
+            </div>
+            <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">AI Enablement &amp; Intelligent Automation</h3>
+            <ul class="flex flex-wrap gap-gutter-xs font-body text-body-md text-dark-on-surface">
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-low">AI-assisted business analysis</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-low">AI-powered documentation</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-low">AI-driven design</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-low">Intelligent automation</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-low">AI workflow integration</li>
+              <li class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-low">AI solution development</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 05 — SELECTED PROJECTS (Editorial Cover Images + AI Category) -->
+      <section id="projects" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div>
+            <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Selected Projects</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs" data-design-text-token="headline-lg">Featured Case Studies</h2>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Project Categories">
+            <button type="button" onclick="filterProjects(&#39;all&#39;, this)" class="project-tab px-gutter-md py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">All Featured</button>
+            <button type="button" onclick="filterProjects(&#39;integration&#39;, this)" class="project-tab px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">System Integration</button>
+            <button type="button" onclick="filterProjects(&#39;ecommerce&#39;, this)" class="project-tab px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">E-commerce &amp; Digital Products</button>
+            <button type="button" onclick="filterProjects(&#39;enterprise&#39;, this)" class="project-tab px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">Enterprise Systems</button>
+            <button type="button" onclick="filterProjects(&#39;ai&#39;, this)" class="project-tab px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container text-dark-primary hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">AI Solutions &amp; Automation</button>
+          </div>
+        </div>
+
+        <div id="featured-projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+
+          <!-- Card 1: Elmich (System Integration) -->
+          <article data-category="integration" class="project-card bg-dark-surface-container-low rounded-lg overflow-hidden flex flex-col justify-between hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+            <div>
+              <div class="relative aspect-video bg-dark-surface-container-lowest overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcf2zRos5ahvfICzlAfcin_BZjn2cfCSwy_cTZc0oCy7hf6oAhRDECrgT4cCWiPP5jw9XHMI0vJ94v2R8kST56e7Zj4rzaumXZ4lcBkwhejehNrHuTH3fsjkjwTwQyXi0XYqJd5laOX_lITCW5cZflp1-Xs49oMu5GJlv0Diifk5ceekx8e3G8EXKTuQ2wINAQs27w3yI8xjcSUrOukUD43-m53cbsCuLHWi5ZpJIw7TNyoEsteZzHglqC79Zw" alt="Illustrative cover for Sapo and Oracle NetSuite integration" class="w-full h-full object-cover" data-stitch-original-src="33373aa9f52db9ed===../../images/cover_integration_erp.jpg">
+                <span class="absolute top-gutter-md right-gutter-md px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest/90 font-mono text-label-sm text-dark-primary">Illustrative Preview</span>
+              </div>
+              <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface-variant">[Elmich Logo]</span>
+                    <span class="font-title text-title-md text-dark-on-surface">Elmich</span>
+                  </div>
+                  <span class="font-mono text-label-sm text-dark-primary">System Integration</span>
+                </div>
+
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Sapo &amp; Oracle NetSuite Integration</h3>
+                <p class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Role: Developer &amp; Technology Consultant</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Conducted system research, API analysis, and integration consulting connecting Sapo commerce operations with Oracle NetSuite ERP.
+                </p>
+
+                <!-- Connected Systems Logo Placeholders -->
+                <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                  <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest font-mono text-label-sm text-dark-on-surface">[Logo] Sapo</span>
+                  <span class="material-symbols-outlined text-title-md text-electric-blue" aria-hidden="true">sync_alt</span>
+                  <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest font-mono text-label-sm text-dark-on-surface">[Logo] Oracle NetSuite</span>
+                </div>
+              </div>
+            </div>
+            <div class="px-gutter-lg md:px-gutter-xl pb-gutter-lg">
+              <button type="button" onclick="openCaseStudy(&#39;elmich&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:text-electric-blue">
+                <span data-design-text-token="label-lg">View Case Study</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2: Next Level Apparel (System Integration) -->
+          <article data-category="integration" class="project-card bg-dark-surface-container-low rounded-lg overflow-hidden flex flex-col justify-between hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+            <div>
+              <div class="relative aspect-video bg-dark-surface-container-lowest overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcf2zRos5ahvfICzlAfcin_BZjn2cfCSwy_cTZc0oCy7hf6oAhRDECrgT4cCWiPP5jw9XHMI0vJ94v2R8kST56e7Zj4rzaumXZ4lcBkwhejehNrHuTH3fsjkjwTwQyXi0XYqJd5laOX_lITCW5cZflp1-Xs49oMu5GJlv0Diifk5ceekx8e3G8EXKTuQ2wINAQs27w3yI8xjcSUrOukUD43-m53cbsCuLHWi5ZpJIw7TNyoEsteZzHglqC79Zw" alt="Illustrative cover for Shopify and Microsoft Dynamics 365 F&amp;O integration" class="w-full h-full object-cover" data-stitch-original-src="33373aa9f52db9ed===../../images/cover_integration_erp.jpg">
+                <span class="absolute top-gutter-md right-gutter-md px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest/90 font-mono text-label-sm text-dark-primary">Illustrative Preview</span>
+              </div>
+              <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface-variant">[NLA Logo]</span>
+                    <span class="font-title text-title-md text-dark-on-surface">Next Level Apparel</span>
+                  </div>
+                  <span class="font-mono text-label-sm text-dark-primary">System Integration</span>
+                </div>
+
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Shopify &amp; Dynamics 365 F&amp;O Integration</h3>
+                <p class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Role: Developer &amp; Technology Consultant</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  API research, integration analysis, and technical consulting linking Shopify storefront workflows with Microsoft Dynamics 365 Finance &amp; Operations.
+                </p>
+
+                <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                  <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest font-mono text-label-sm text-dark-on-surface">[Logo] Shopify</span>
+                  <span class="material-symbols-outlined text-title-md text-electric-blue" aria-hidden="true">sync_alt</span>
+                  <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest font-mono text-label-sm text-dark-on-surface">[Logo] Dynamics 365 F&amp;O</span>
+                </div>
+              </div>
+            </div>
+            <div class="px-gutter-lg md:px-gutter-xl pb-gutter-lg">
+              <button type="button" onclick="openCaseStudy(&#39;nla&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:text-electric-blue">
+                <span data-design-text-token="label-lg">View Case Study</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 3: Abbott (5 Brands) (E-commerce) -->
+          <article data-category="ecommerce" class="project-card bg-dark-surface-container-low rounded-lg overflow-hidden flex flex-col justify-between hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+            <div>
+              <div class="relative aspect-video bg-dark-surface-container-lowest overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZp1lfxfn6x8Bz4bzIZCHfXWHaYzwCszEdesFpBIVvo2rkl_nW5F6CrqVHb2uHfM5iN_c3DWEi9eYyv5T1YuGm6EZeqoQ8ziFUU4zmz1z6gR6CpdWqHZB15XMUvKo8QODBOdMz78B_zRYryeOkH8iUQWVcHqv970AqteNO97KS13qR0uUCi-y8UixofXgSDLRoSHuijnTMOz0olZ5Oabo91-iOuDUVXO2LTc_-LLW-_Xl45P5qVRAw64U266XIseKUCsEd0w" alt="Illustrative cover for Abbott multi-brand e-commerce platform" class="w-full h-full object-cover" data-stitch-original-src="a766523ef47b67aa===../../images/cover_ecommerce_omnichannel.jpg">
+                <span class="absolute top-gutter-md right-gutter-md px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest/90 font-mono text-label-sm text-dark-primary">Illustrative Preview</span>
+              </div>
+              <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface-variant">[Abbott Logo]</span>
+                    <span class="font-title text-title-md text-dark-on-surface">Abbott (5 Brands)</span>
+                  </div>
+                  <span class="font-mono text-label-sm text-dark-primary">E-commerce &amp; Digital</span>
+                </div>
+
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Multi-Brand E-commerce Platform</h3>
+                <p class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Role: Lead Business Analyst</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Led requirement analysis, functional specifications, and stakeholder coordination across five Abbott brand storefronts.
+                </p>
+              </div>
+            </div>
+            <div class="px-gutter-lg md:px-gutter-xl pb-gutter-lg">
+              <button type="button" onclick="openCaseStudy(&#39;abbott&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:text-electric-blue">
+                <span data-design-text-token="label-lg">View Case Study</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 4: Jollibee (E-commerce - shown in filter & archive) -->
+          <article data-category="ecommerce" class="project-card bg-dark-surface-container-low rounded-lg overflow-hidden flex flex-col justify-between hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change" hidden>
+            <div>
+              <div class="relative aspect-video bg-dark-surface-container-lowest overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZp1lfxfn6x8Bz4bzIZCHfXWHaYzwCszEdesFpBIVvo2rkl_nW5F6CrqVHb2uHfM5iN_c3DWEi9eYyv5T1YuGm6EZeqoQ8ziFUU4zmz1z6gR6CpdWqHZB15XMUvKo8QODBOdMz78B_zRYryeOkH8iUQWVcHqv970AqteNO97KS13qR0uUCi-y8UixofXgSDLRoSHuijnTMOz0olZ5Oabo91-iOuDUVXO2LTc_-LLW-_Xl45P5qVRAw64U266XIseKUCsEd0w" alt="Illustrative cover for Jollibee e-commerce website and mobile app" class="w-full h-full object-cover" data-stitch-original-src="a766523ef47b67aa===../../images/cover_ecommerce_omnichannel.jpg">
+                <span class="absolute top-gutter-md right-gutter-md px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest/90 font-mono text-label-sm text-dark-primary">Illustrative Preview</span>
+              </div>
+              <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface-variant">[Jollibee Logo]</span>
+                    <span class="font-title text-title-md text-dark-on-surface">Jollibee</span>
+                  </div>
+                  <span class="font-mono text-label-sm text-dark-primary">E-commerce &amp; Digital</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">E-commerce Website &amp; Mobile App</h3>
+                <p class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Role: Lead Business Analyst</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Defined ordering workflows, business rules, and functional specifications across web and mobile channels.
+                </p>
+              </div>
+            </div>
+            <div class="px-gutter-lg md:px-gutter-xl pb-gutter-lg">
+              <button type="button" onclick="openCaseStudy(&#39;jollibee&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:text-electric-blue">
+                <span data-design-text-token="label-lg">View Case Study</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 5: Enterprise ERP & Digital Transformation -->
+          <article data-category="enterprise" class="project-card bg-dark-surface-container-low rounded-lg overflow-hidden flex flex-col justify-between hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+            <div>
+              <div class="relative aspect-video bg-dark-surface-container-lowest overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwV6o9FD7_H0i4KLk0fDk4oIAlyiTilH3gYs8Ec8zolFFpSVnsTbO4_vVNu7fRO7NNumqcy6gIlLoWh_MJICj7T-g8efk9brX7GZekxHluMytr8w1IIr7NAN7DjhIwB-IjOMiTLjGU2C6l6z69PwhPEeYwBQ4A3AWogPVL8Yg-hmEb6LIvKvmW8CJ695ziIKj02u7V4IIYuexEG02ZIAXW_p96etr7MLrFfAma38H7VtKUd5kWmIicjp49DVRw0-fU2XGn8e9I9GnO" alt="Illustrative cover for Enterprise ERP and Digital Transformation" class="w-full h-full object-cover" data-stitch-original-src="4cc44f8c1d90a37f===../../images/cover_enterprise_transformation.jpg">
+                <span class="absolute top-gutter-md right-gutter-md px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest/90 font-mono text-label-sm text-dark-primary">Illustrative Preview</span>
+              </div>
+              <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface-variant">[Org Logo]</span>
+                    <span class="font-title text-title-md text-dark-on-surface">Enterprise Systems</span>
+                  </div>
+                  <span class="font-mono text-label-sm text-dark-primary">Enterprise Systems</span>
+                </div>
+
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Enterprise ERP &amp; Digital Transformation</h3>
+                <p class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Role: Business Analyst · Process &amp; Functional Design</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Process modeling and functional specifications spanning RFID production tracking, efficiency reporting, QC, packing, and HRM.
+                </p>
+              </div>
+            </div>
+            <div class="px-gutter-lg md:px-gutter-xl pb-gutter-lg">
+              <button type="button" onclick="openCaseStudy(&#39;enterprise&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:text-electric-blue">
+                <span data-design-text-token="label-lg">View Case Study</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 6: ERP AI Knowledge Assistant (AI Solutions & Automation) -->
+          <article data-category="ai" class="project-card bg-dark-surface-container-low rounded-lg overflow-hidden flex flex-col justify-between hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+            <div>
+              <div class="relative aspect-video bg-dark-surface-container-lowest overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDtXLnO1UqYWmz3O3tINri_V-rIv0t0yrYhQ9YxdS8VdC3LtDWF1s7kY7fmHeEPL67Ye3qrDQ9JnNwsyMVhdUWDDhckn-xJl1XMV-ndtqISMmN7c8QrDIkD01goYuzlyEY8qzV1w2Ynu4TW-IsWFDBHDbkImz1jRZm34Veeg8bz5rczkEBz9ccfbpwWYv3xapPcpSFE1wt6ChJEijyajYXB7OezE3EXsHoy9SsOl4LEJZ4wKMOeJa1FZ1ic2U-8W0HOidcS9Xs" alt="Illustrative conversational AI interface for ERP knowledge assistant" class="w-full h-full object-cover" data-stitch-original-src="77041af5846708c2===../../images/cover_ai_knowledge_assistant.jpg">
+                <span class="absolute top-gutter-md right-gutter-md px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest/90 font-mono text-label-sm text-dark-primary">Illustrative Preview</span>
+              </div>
+              <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-primary">[AI Assistant]</span>
+                  </div>
+                  <span class="font-mono text-label-sm text-dark-primary">AI Solutions &amp; Automation</span>
+                </div>
+
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">ERP AI Knowledge Assistant</h3>
+                <p class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Role: Solution Design &amp; AI Enablement</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Designed to help enterprise users access system knowledge and operational guidance through a conversational AI interface.
+                </p>
+              </div>
+            </div>
+            <div class="px-gutter-lg md:px-gutter-xl pb-gutter-lg">
+              <button type="button" onclick="openCaseStudy(&#39;ai_assistant&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:text-electric-blue">
+                <span data-design-text-token="label-lg">View Case Study</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 7: AI-powered Testing Assistant (AI Solutions & Automation) -->
+          <article data-category="ai" class="project-card bg-dark-surface-container-low rounded-lg overflow-hidden flex flex-col justify-between hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+            <div>
+              <div class="relative aspect-video bg-dark-surface-container-lowest overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCg1NJO2Jrs99yRUJQrCsm2b_5VcwNtnqD_UZMD9cBOD9WI1_qwedaDw6_slJeIs6mipwbarqxYvIt5ZLi2gu-_p3uGLug4-9UzGwM7Ic8JZ9f5PkJ9RotRh6gPmBjtn2swepVc_-m1An6Pu5em2JhgGlT4mqI9yqiVrjN_7WVhLA6M8bdnYcLMeOaFDsNcIHztSeVE2ig-5bR-xrehZMkjqV2jMveeASn4xdIAfM8JTgt1sp6JB4CAd2LJWPdRGhBB31mfTQ" alt="Illustrative connected automation workflow for AI-powered testing assistant" class="w-full h-full object-cover" data-stitch-original-src="b44f9deb9372ce45===../../images/cover_ai_testing_automation.jpg">
+                <span class="absolute top-gutter-md right-gutter-md px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest/90 font-mono text-label-sm text-dark-primary">Illustrative Preview</span>
+              </div>
+              <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface">[Logo] n8n</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-primary">AI Tools</span>
+                  </div>
+                  <span class="font-mono text-label-sm text-dark-primary">AI Solutions &amp; Automation</span>
+                </div>
+
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">AI-powered Testing Assistant</h3>
+                <p class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Role: Workflow &amp; Automation Design</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Intelligent workflow automation built with n8n and AI tools to support structured system testing and QA preparation.
+                </p>
+              </div>
+            </div>
+            <div class="px-gutter-lg md:px-gutter-xl pb-gutter-lg">
+              <button type="button" onclick="openCaseStudy(&#39;ai_testing&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:text-electric-blue">
+                <span data-design-text-token="label-lg">View Case Study</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 8: AI-powered Business Analysis Workflow (Shown in AI tab & archive) -->
+          <article data-category="ai" class="project-card bg-dark-surface-container-low rounded-lg overflow-hidden flex flex-col justify-between hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change" hidden>
+            <div>
+              <div class="relative aspect-video bg-dark-surface-container-lowest overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCImx0TJQAHHCUr1LVqsawPBFmoZ7PyY9AJ8Wo8mYYKs0sK9rPE6u3gTij_ToBGSLD1d3W4UqjOm1gMMSjw_PqEDB8p8r4u27BqHfooy-rYsFxljKyQN_K6A0caBZvhO5AnkxkTyJ4ir9QVHNtV-duFUo_hWwvUsojU0xCLBLGe1B4SOpbPFbp9ioXqJpYWXjdfz8ucLH-Z0_e8v4cY4qmulUeWihIEuYJAGSDO3mV3ZPw1DDpj1PXVlzoivq9-" alt="Illustrative interconnected AI and human validation workflow for business analysis" class="w-full h-full object-cover" data-stitch-original-src="adfc9434b3808859===../../images/cover_ai_ba_workflow.jpg">
+                <span class="absolute top-gutter-md right-gutter-md px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest/90 font-mono text-label-sm text-dark-primary">Illustrative Preview</span>
+              </div>
+              <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-primary">[Human-in-the-Loop AI]</span>
+                  <span class="font-mono text-label-sm text-dark-primary">AI Solutions &amp; Automation</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">AI-powered Business Analysis Workflow</h3>
+                <p class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Role: BA &amp; AI Workflow Architect</p>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Interconnected workflow integrating AI tools with human validation across requirement analysis, documentation, process modeling, UI/UX design, and solution development.
+                </p>
+              </div>
+            </div>
+            <div class="px-gutter-lg md:px-gutter-xl pb-gutter-lg">
+              <button type="button" onclick="openCaseStudy(&#39;ai_ba&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:text-electric-blue">
+                <span data-design-text-token="label-lg">View Case Study</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Additional Project Catalog (Revealed via View All Projects) -->
+        <div id="all-projects-archive" hidden class="mt-gutter-xl bg-dark-surface-container-low rounded-lg p-gutter-lg md:p-gutter-xl">
+          <div class="border-b border-dark-outline-variant pb-gutter-md mb-gutter-lg">
+            <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Complete Project Portfolio</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Additional engagements across system integration, e-commerce, enterprise transformation, and AI workflows.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+            <div>
+              <h4 class="font-mono text-label-sm text-dark-primary uppercase mb-gutter-sm" data-design-text-token="label-sm">System Integration</h4>
+              <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+                <li>Elmich — Sapo &amp; Oracle NetSuite</li>
+                <li>Next Level Apparel — Shopify &amp; Dynamics 365 F&amp;O</li>
+                <li>Dapharco — Sapo &amp; ITG 3S ERP</li>
+                <li>Mimone — Shopline &amp; SQL Account</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-mono text-label-sm text-dark-primary uppercase mb-gutter-sm" data-design-text-token="label-sm">E-commerce &amp; Digital</h4>
+              <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+                <li>Abbott (5 Brands) — Lead BA</li>
+                <li>Jollibee — Web &amp; App (Lead BA)</li>
+                <li>La Vie D2C — Web &amp; App (Lead BA)</li>
+                <li>Menas — Web &amp; App (Lead BA)</li>
+                <li>MMVN — Supporting BA</li>
+                <li>Hoa Sen — Supporting BA</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-mono text-label-sm text-dark-primary uppercase mb-gutter-sm" data-design-text-token="label-sm">Enterprise Systems</h4>
+              <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+                <li>RFID Production Tracking</li>
+                <li>Production Efficiency Reporting</li>
+                <li>Quality Control Management</li>
+                <li>Packing &amp; Shipment Management</li>
+                <li>Customer-facing Mobile Application</li>
+                <li>HRM Implementation</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-mono text-label-sm text-dark-primary uppercase mb-gutter-sm" data-design-text-token="label-sm">AI Solutions &amp; Automation</h4>
+              <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+                <li>ERP AI Knowledge Assistant</li>
+                <li>AI-powered Testing Assistant (n8n)</li>
+                <li>AI-powered Business Analysis Workflow</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-gutter-xl flex justify-center">
+          <button type="button" id="view-all-btn" onclick="toggleAllProjects()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-dark-surface-container text-dark-on-surface font-label text-label-lg hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">View All Projects</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- DEDICATED SECTION — AI & INTELLIGENT AUTOMATION -->
+      <section id="ai-automation" aria-labelledby="ai-heading" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+            <div class="lg:col-span-7">
+              <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">AI &amp; INTELLIGENT AUTOMATION</span>
+              <h2 id="ai-heading" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs" data-design-text-token="headline-lg">Beyond Using AI. Building with AI.</h2>
+            </div>
+            <div class="lg:col-span-5">
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Leveraging artificial intelligence to accelerate analysis, enhance product development, automate workflows, and build intelligent solutions.
+              </p>
+            </div>
+          </div>
+
+          <!-- 8 AI Application Areas -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+            <div class="bg-dark-surface-container rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">description</span>
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">AI-powered Documentation</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Business requirements, functional specifications, change requests, user guides and test documentation.</p>
+            </div>
+
+            <div class="bg-dark-surface-container rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">draw</span>
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">AI-driven UI/UX Design</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Wireframes, interface design, rapid prototyping and vibe design.</p>
+            </div>
+
+            <div class="bg-dark-surface-container rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">account_tree</span>
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Intelligent Process Modeling</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Business process diagrams, sequence diagrams, system flows and knowledge visualization.</p>
+            </div>
+
+            <div class="bg-dark-surface-container rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">fact_check</span>
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">AI-assisted Business Analysis</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Use case analysis, business rules, requirement validation and impact assessment.</p>
+            </div>
+
+            <div class="bg-dark-surface-container rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">forum</span>
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">AI Knowledge Assistant</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Conversational AI solutions that help enterprise users access system knowledge and operational guidance.</p>
+            </div>
+
+            <div class="bg-dark-surface-container rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">smart_toy</span>
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">AI-powered Test Automation</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Custom AI-assisted testing workflows using n8n.</p>
+            </div>
+
+            <div class="bg-dark-surface-container rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">hub</span>
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">AI Integration &amp; Orchestration</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Connecting multiple AI tools and platforms into integrated workflows.</p>
+            </div>
+
+            <div class="bg-dark-surface-container rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">code</span>
+              <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">AI-assisted Development</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Vibe coding, rapid solution prototyping, API research and technical problem-solving.</p>
+            </div>
+          </div>
+
+          <!-- AI Tool Ecosystem -->
+          <div class="pt-gutter-lg border-t border-dark-outline-variant">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm mb-gutter-md">
+              <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">AI Tool Ecosystem</h3>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Replaceable official logo slots · Distinct roles</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md">
+              <div class="bg-dark-surface-container-lowest rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">ChatGPT</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant">[Logo]</span>
+                </div>
+                <span class="font-mono text-label-sm text-dark-primary" data-design-text-token="label-sm">Analysis &amp; Documentation</span>
+              </div>
+
+              <div class="bg-dark-surface-container-lowest rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Google NotebookLM</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant">[Logo]</span>
+                </div>
+                <span class="font-mono text-label-sm text-dark-primary" data-design-text-token="label-sm">Knowledge Synthesis</span>
+              </div>
+
+              <div class="bg-dark-surface-container-lowest rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Google Stitch</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant">[Logo]</span>
+                </div>
+                <span class="font-mono text-label-sm text-dark-primary" data-design-text-token="label-sm">AI-driven UI/UX Design</span>
+              </div>
+
+              <div class="bg-dark-surface-container-lowest rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">n8n</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant">[Logo]</span>
+                </div>
+                <span class="font-mono text-label-sm text-dark-primary" data-design-text-token="label-sm">Workflow &amp; Test Automation</span>
+              </div>
+
+              <div class="bg-dark-surface-container-lowest rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Base44</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant">[Logo]</span>
+                </div>
+                <span class="font-mono text-label-sm text-dark-primary" data-design-text-token="label-sm">Rapid Solution Prototyping</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 06 — CAREER JOURNEY -->
+      <section id="experience" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-4">
+            <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Career Journey</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs" data-design-text-token="headline-lg">From Code to Consulting, Product &amp; AI Enablement</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-md text-pretty" data-design-text-token="body-md">
+              Verified employment history preserving official titles while showing how technical, business, product, delivery, and AI capabilities evolved.
+            </p>
+          </div>
+
+          <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+            <!-- Un-Available -->
+            <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+                <div class="flex items-center gap-gutter-md">
+                  <div class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface-variant">[Logo]</div>
+                  <div>
+                    <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Business Analyst</h3>
+                    <p class="font-label text-label-lg text-dark-primary" data-design-text-token="label-lg">Un-Available</p>
+                  </div>
+                </div>
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">March 2026 – Present</span>
+              </div>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Leading business analysis, functional specifications, and enterprise digitalization while applying AI-assisted analysis, documentation, UI/UX prototyping, and n8n workflow automation.
+              </p>
+            </div>
+
+            <!-- Magenest -->
+            <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+                <div class="flex items-center gap-gutter-md">
+                  <div class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface-variant">[Logo]</div>
+                  <div>
+                    <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Business Analyst</h3>
+                    <p class="font-label text-label-lg text-dark-primary" data-design-text-token="label-lg">Magenest</p>
+                  </div>
+                </div>
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">June 2025 – January 2026</span>
+              </div>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Served as Lead and Supporting Business Analyst on multi-brand e-commerce websites and mobile applications, owning requirement discovery, solution consulting, backlog alignment, and UAT delivery.
+              </p>
+            </div>
+
+            <!-- Beehexa -->
+            <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+                <div class="flex items-center gap-gutter-md">
+                  <div class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface-variant">[Logo]</div>
+                  <div>
+                    <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Developer &amp; Technology Consultant</h3>
+                    <p class="font-label text-label-lg text-dark-primary" data-design-text-token="label-lg">Beehexa</p>
+                  </div>
+                </div>
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">April 2023 – May 2025</span>
+              </div>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Conducted API and system research, developed ERP and e-commerce integrations, advised clients on technical feasibility, and coordinated delivery across cross-platform projects.
+              </p>
+            </div>
+
+            <!-- IT The Gioi Di Dong (MWG) -->
+            <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+                <div class="flex items-center gap-gutter-md">
+                  <div class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface-variant">[Logo]</div>
+                  <div>
+                    <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Intern Developer</h3>
+                    <p class="font-label text-label-lg text-dark-primary" data-design-text-token="label-lg">IT The Gioi Di Dong (MWG)</p>
+                  </div>
+                </div>
+                <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">July 2021 – January 2022</span>
+              </div>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Built foundational enterprise software engineering skills, working with structured codebases, databases, and collaborative development workflows.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 07 — SYSTEM & PLATFORM EXPERTISE -->
+      <section aria-labelledby="platforms-heading" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div class="mb-gutter-xl">
+          <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">System &amp; Platform Expertise</span>
+          <h2 id="platforms-heading" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs" data-design-text-token="headline-lg">Platforms, Protocols &amp; Tools</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">ERP &amp; Accounting</h3>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span title="Oracle NetSuite" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] Oracle NetSuite</span>
+              <span title="Microsoft Dynamics 365 Finance &amp; Operations" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] Microsoft Dynamics 365 F&amp;O</span>
+              <span title="Microsoft Dynamics 365 Business Central" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] Dynamics 365 Business Central</span>
+              <span title="Infor SyteLine" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] Infor SyteLine</span>
+              <span title="QuickBooks" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] QuickBooks</span>
+              <span title="ITG 3S ERP" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] ITG 3S ERP</span>
+              <span title="SQL Account" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] SQL Account</span>
+              <span title="Odoo" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] Odoo</span>
+            </div>
+          </div>
+
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">E-commerce &amp; POS</h3>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span title="Shopify" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] Shopify</span>
+              <span title="Magento" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] Magento</span>
+              <span title="Shopline" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] Shopline</span>
+              <span title="BigCommerce" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] BigCommerce</span>
+              <span title="Lazada" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] Lazada</span>
+              <span title="Sapo" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] Sapo</span>
+              <span title="KiotViet" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] KiotViet</span>
+            </div>
+          </div>
+
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Technical Stack</h3>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface">C#</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface">JavaScript</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface">Vue.js</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface">AngularJS</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface">PostgreSQL</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface">MySQL</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface">Oracle Database</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface">SQL</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-primary">REST API</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-primary">GraphQL</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-primary">SOAP</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-primary">Postman</span>
+            </div>
+          </div>
+
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Design, Testing &amp; Productivity</h3>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] Figma</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] Azure DevOps</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] Playwright</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] Docker</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">[Logo] n8n</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-on-surface">Browser DevTools</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-primary">Generative AI Tools</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 08 — HOW I WORK -->
+      <section aria-labelledby="process-heading" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg md:p-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div>
+              <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">How I Work</span>
+              <h2 id="process-heading" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs" data-design-text-token="headline-lg">End-to-End Product &amp; Delivery Lifecycle</h2>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+              Connecting business, technology, product, and delivery in a continuous improvement loop.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-7 gap-gutter-sm">
+            <div class="bg-dark-surface-container rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-dark-primary">STAGE 1</span>
+              <h3 class="font-title text-title-md text-dark-on-surface">Discover</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Align on business goals.</p>
+            </div>
+            <div class="bg-dark-surface-container rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-dark-primary">STAGE 2</span>
+              <h3 class="font-title text-title-md text-dark-on-surface">Research &amp; Analyze</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Audit APIs &amp; workflows.</p>
+            </div>
+            <div class="bg-dark-surface-container rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-dark-primary">STAGE 3</span>
+              <h3 class="font-title text-title-md text-dark-on-surface">Define &amp; Prioritize</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Shape MVP &amp; backlog.</p>
+            </div>
+            <div class="bg-dark-surface-container rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-dark-primary">STAGE 4</span>
+              <h3 class="font-title text-title-md text-dark-on-surface">Design Solutions</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Specs, rules &amp; UX.</p>
+            </div>
+            <div class="bg-dark-surface-container rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-dark-primary">STAGE 5</span>
+              <h3 class="font-title text-title-md text-dark-on-surface">Manage Delivery</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Coordinate teams &amp; scope.</p>
+            </div>
+            <div class="bg-dark-surface-container rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-dark-primary">STAGE 6</span>
+              <h3 class="font-title text-title-md text-dark-on-surface">Validate &amp; Launch</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant">UAT &amp; rollout.</p>
+            </div>
+            <div class="bg-dark-surface-container border border-electric-blue rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-dark-primary">STAGE 7</span>
+              <h3 class="font-title text-title-md text-dark-on-surface">Measure &amp; Improve</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Continuous iteration.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 09 — EDUCATION & CERTIFICATIONS -->
+      <section aria-labelledby="education-heading" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div class="mb-gutter-xl">
+          <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Credentials</span>
+          <h2 id="education-heading" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs" data-design-text-token="headline-lg">Education &amp; Certifications</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-lg text-dark-on-surface pb-gutter-sm border-b border-dark-outline-variant" data-design-text-token="title-lg">Academic Background</h3>
+
+            <div class="flex items-start gap-gutter-md py-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface-variant shrink-0">[HUTECH]</span>
+              <div>
+                <h4 class="font-title text-title-md text-dark-on-surface">Master of Business Administration (MBA)</h4>
+                <p class="font-body text-body-md text-dark-on-surface-variant">HUTECH University · Started March 2024 · Graduation pending</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+              <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface-variant shrink-0">[HUTECH]</span>
+              <div>
+                <h4 class="font-title text-title-md text-dark-on-surface">Information Technology</h4>
+                <p class="font-body text-body-md text-dark-on-surface-variant">HUTECH University · 2018–2023 · GPA 3.48/4.0</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+              <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface-variant shrink-0">[UEA]</span>
+              <div>
+                <h4 class="font-title text-title-md text-dark-on-surface">International Exchange Student Program</h4>
+                <p class="font-body text-body-md text-dark-on-surface-variant">University of East Asia, Japan · May–September 2022</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+              <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface-variant shrink-0">[KIT]</span>
+              <div>
+                <h4 class="font-title text-title-md text-dark-on-surface">KIT-VJIT Internship Program</h4>
+                <p class="font-body text-body-md text-dark-on-surface-variant">Kanazawa Institute of Technology · August–September 2021</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-lg text-dark-on-surface pb-gutter-sm border-b border-dark-outline-variant" data-design-text-token="title-lg">Professional Certifications</h3>
+
+            <div class="flex items-start gap-gutter-md py-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-primary shrink-0">[Badge]</span>
+              <div>
+                <h4 class="font-title text-title-md text-dark-on-surface">Oracle NetSuite Certified AI Foundations Associate</h4>
+                <p class="font-mono text-label-sm text-dark-on-surface-variant">Oracle NetSuite · Certification Badge Placeholder</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+              <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-primary shrink-0">[Badge]</span>
+              <div>
+                <h4 class="font-title text-title-md text-dark-on-surface">Oracle NetSuite Certified BI and Reporting Associate</h4>
+                <p class="font-mono text-label-sm text-dark-on-surface-variant">Oracle NetSuite · Certification Badge Placeholder</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+              <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-primary shrink-0">[Badge]</span>
+              <div>
+                <h4 class="font-title text-title-md text-dark-on-surface">Oracle NetSuite Certified Financial Associate</h4>
+                <p class="font-mono text-label-sm text-dark-on-surface-variant">Oracle NetSuite · Certification Badge Placeholder</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+              <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-primary shrink-0">[Badge]</span>
+              <div>
+                <h4 class="font-title text-title-md text-dark-on-surface">Japanese Language Certificate (Equivalent to N3)</h4>
+                <p class="font-mono text-label-sm text-dark-on-surface-variant">Issued by HUTECH · Badge Placeholder</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 10 — TESTIMONIALS & RECOMMENDATIONS -->
+      <section aria-labelledby="testimonials-heading" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Testimonials &amp; Recommendations</span>
+            <h2 id="testimonials-heading" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs" data-design-text-token="headline-lg">What People Say About Me.</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">Perspectives from people I&#39;ve collaborated with throughout my professional journey.</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" onclick="shiftTestimonials(-1)" aria-label="Previous recommendation" class="w-10 h-10 rounded bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            </button>
+            <button type="button" onclick="shiftTestimonials(1)" aria-label="Next recommendation" class="w-10 h-10 rounded bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="testimonials-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <span class="font-mono text-label-sm text-dark-primary">[Relationship: Manager / Lead]</span>
+              <p class="font-body text-body-md text-dark-on-surface-variant italic text-pretty">&#34;[Editable recommendation placeholder — insert verified endorsement here.]&#34;</p>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-10 h-10 rounded-full bg-dark-surface-container border border-dashed border-dark-outline-variant flex items-center justify-center text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+                </div>
+                <div>
+                  <p class="font-title text-title-md text-dark-on-surface">[Full Name]</p>
+                  <p class="font-mono text-label-sm text-dark-on-surface-variant">[Job Title] · [Company Name]</p>
+                </div>
+              </div>
+              <a href="#contact" aria-label="LinkedIn profile placeholder" class="text-dark-primary hover:text-electric-blue">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <span class="font-mono text-label-sm text-dark-primary">[Relationship: Client / Stakeholder]</span>
+              <p class="font-body text-body-md text-dark-on-surface-variant italic text-pretty">&#34;[Editable recommendation placeholder — insert verified endorsement here.]&#34;</p>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-10 h-10 rounded-full bg-dark-surface-container border border-dashed border-dark-outline-variant flex items-center justify-center text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+                </div>
+                <div>
+                  <p class="font-title text-title-md text-dark-on-surface">[Full Name]</p>
+                  <p class="font-mono text-label-sm text-dark-on-surface-variant">[Job Title] · [Company Name]</p>
+                </div>
+              </div>
+              <a href="#contact" aria-label="LinkedIn profile placeholder" class="text-dark-primary hover:text-electric-blue">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <span class="font-mono text-label-sm text-dark-primary">[Relationship: Developer / Colleague]</span>
+              <p class="font-body text-body-md text-dark-on-surface-variant italic text-pretty">&#34;[Editable recommendation placeholder — insert verified endorsement here.]&#34;</p>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-10 h-10 rounded-full bg-dark-surface-container border border-dashed border-dark-outline-variant flex items-center justify-center text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+                </div>
+                <div>
+                  <p class="font-title text-title-md text-dark-on-surface">[Full Name]</p>
+                  <p class="font-mono text-label-sm text-dark-on-surface-variant">[Job Title] · [Company Name]</p>
+                </div>
+              </div>
+              <a href="#contact" aria-label="LinkedIn profile placeholder" class="text-dark-primary hover:text-electric-blue">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 11 — CONTACT -->
+      <section id="contact" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Contact</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">Let&#39;s Build Something Meaningful.</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              Open to opportunities across Business Analysis, Product Ownership, Technology Consulting, Project Delivery, and AI-enabled Digital Transformation.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <a href="mailto:your.email@domain.com" class="bg-dark-surface-container hover:bg-dark-surface-container-high rounded-md p-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">mail</span>
+                <div>
+                  <p class="font-mono text-label-sm text-dark-on-surface-variant">EMAIL</p>
+                  <p class="font-label text-label-lg text-dark-on-surface">[your.email@domain.com]</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant" aria-hidden="true">north_east</span>
+            </a>
+
+            <a href="#contact" class="bg-dark-surface-container hover:bg-dark-surface-container-high rounded-md p-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">badge</span>
+                <div>
+                  <p class="font-mono text-label-sm text-dark-on-surface-variant">LINKEDIN</p>
+                  <p class="font-label text-label-lg text-dark-on-surface">[linkedin.com/in/taitain]</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant" aria-hidden="true">north_east</span>
+            </a>
+
+            <button type="button" onclick="showCvToast()" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+              <span data-design-text-token="label-lg">Download CV</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-dark-outline-variant bg-dark-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <span class="font-display text-title-md text-dark-on-surface">TAITAIN<span class="text-electric-blue">.</span></span>
+          <span class="font-body text-body-md text-dark-on-surface-variant">Thai Thanh Tuan · Business, Technology, Product &amp; AI</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#home" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">Home</a>
+          <a href="#about" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">About</a>
+          <a href="#projects" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">Projects</a>
+          <a href="#ai-automation" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">AI &amp; Automation</a>
+          <a href="#experience" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">Experience</a>
+          <a href="#contact" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Case Study Preview Modal -->
+  <div id="case-study-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden class="fixed inset-0 z-50 bg-dark-surface-container-lowest/90 flex items-center justify-center p-gutter-md">
+    <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-lg max-w-2xl w-full p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-start justify-between gap-gutter-md border-b border-dark-outline-variant pb-gutter-md">
+        <div>
+          <span id="modal-tag" class="font-mono text-label-sm text-dark-primary uppercase">CASE STUDY</span>
+          <h3 id="modal-title" class="font-headline text-headline-md text-dark-on-surface mt-gutter-xs">Project Title</h3>
+        </div>
+        <button type="button" onclick="closeCaseStudy()" aria-label="Close case study" class="inline-flex items-center justify-center w-10 h-10 rounded bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-gutter-md">
+        <div>
+          <h4 class="font-title text-title-md text-dark-on-surface">Scope &amp; Context</h4>
+          <p id="modal-context" class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs"></p>
+        </div>
+        <div>
+          <h4 class="font-title text-title-md text-dark-on-surface">Functional Responsibility</h4>
+          <p id="modal-solution" class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs"></p>
+        </div>
+      </div>
+      <div class="flex justify-end pt-gutter-sm border-t border-dark-outline-variant">
+        <button type="button" onclick="closeCaseStudy()" class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Placeholder Toast -->
+  <div id="cv-toast" role="status" aria-live="polite" hidden class="fixed bottom-gutter-lg right-gutter-lg z-50 bg-dark-surface-container border border-electric-blue rounded-md px-gutter-lg py-gutter-md flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">info</span>
+    <span class="font-label text-label-lg text-dark-on-surface">CV download placeholder — link your PDF resume file here.</span>
+  </div>
+
+  <script>
+    const caseStudies = {
+      elmich: {
+        tag: "System Integration · Elmich",
+        title: "Sapo & Oracle NetSuite Integration",
+        context: "Integration engagement connecting Sapo commerce operations with Oracle NetSuite ERP.",
+        solution: "Conducted system research, API analysis, technical feasibility, and integration consulting as Developer & Technology Consultant."
+      },
+      nla: {
+        tag: "System Integration · Next Level Apparel",
+        title: "Shopify & Microsoft Dynamics 365 F&O Integration",
+        context: "Cross-platform integration connecting Shopify e-commerce workflows with Microsoft Dynamics 365 Finance & Operations.",
+        solution: "Performed API research, integration analysis, and technical consulting as Developer & Technology Consultant."
+      },
+      abbott: {
+        tag: "E-commerce & Digital · Abbott (5 Brands)",
+        title: "Multi-Brand E-commerce Platform",
+        context: "Enterprise digital commerce initiative spanning five Abbott brand storefronts.",
+        solution: "Led business analysis, requirement gathering, functional specifications, and stakeholder alignment as Lead Business Analyst."
+      },
+      jollibee: {
+        tag: "E-commerce & Digital · Jollibee",
+        title: "E-commerce Website & Mobile App",
+        context: "Omnichannel digital ordering experience across web storefront and mobile application.",
+        solution: "Served as Lead Business Analyst defining customer journeys, business rules, and functional specifications."
+      },
+      enterprise: {
+        tag: "Enterprise Systems · Digital Transformation",
+        title: "Enterprise ERP & Digital Transformation",
+        context: "Enterprise digitalization spanning RFID production tracking, efficiency reporting, QC, packing, customer mobile app, and HRM.",
+        solution: "Owned process modeling, requirement analysis, functional specifications, and UAT coordination."
+      },
+      ai_assistant: {
+        tag: "AI Solutions & Automation",
+        title: "ERP AI Knowledge Assistant",
+        context: "Conversational AI initiative designed to help enterprise users access system knowledge and operational guidance.",
+        solution: "Defined knowledge structure, conversational guidance flows, and solution design."
+      },
+      ai_testing: {
+        tag: "AI Solutions & Automation · n8n",
+        title: "AI-powered Testing Assistant",
+        context: "Intelligent workflow automation using n8n and AI tools to support system testing.",
+        solution: "Designed connected workflow orchestration linking test inputs, AI-assisted analysis, and QA review."
+      },
+      ai_ba: {
+        tag: "AI Solutions & Automation",
+        title: "AI-powered Business Analysis Workflow",
+        context: "Integrated workflow combining AI tools with human validation across requirement analysis, documentation, modeling, UI/UX design, and development.",
+        solution: "Established structured human-in-the-loop checkpoints across the BA and product delivery lifecycle."
+      }
+    };
+
+    function openCaseStudy(id) {
+      const data = caseStudies[id];
+      if (!data) return;
+      document.getElementById('modal-tag').textContent = data.tag;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-context').textContent = data.context;
+      document.getElementById('modal-solution').textContent = data.solution;
+      document.getElementById('case-study-modal').hidden = false;
+    }
+
+    function closeCaseStudy() {
+      document.getElementById('case-study-modal').hidden = true;
+    }
+
+    function filterProjects(category, btn) {
+      document.querySelectorAll('.project-tab').forEach(tab => {
+        tab.className = 'project-tab px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change';
+      });
+      btn.className = 'project-tab px-gutter-md py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change';
+
+      const defaultFeatured = ['elmich', 'nla', 'abbott', 'enterprise', 'ai_assistant', 'ai_testing'];
+      document.querySelectorAll('.project-card').forEach((card, idx) => {
+        if (category === 'all') {
+          card.hidden = idx === 3 || idx === 7;
+        } else {
+          card.hidden = card.dataset.category !== category;
+        }
+      });
+    }
+
+    function toggleAllProjects() {
+      const archive = document.getElementById('all-projects-archive');
+      const btn = document.getElementById('view-all-btn');
+      const isHidden = archive.hidden;
+      archive.hidden = !isHidden;
+      btn.querySelector('span[data-design-text-token]').textContent = isHidden ? 'Hide Additional Projects' : 'View All Projects';
+    }
+
+    function shiftTestimonials(dir) {
+      const grid = document.getElementById('testimonials-grid');
+      const cards = Array.from(grid.children);
+      if (dir > 0) {
+        grid.appendChild(cards[0]);
+      } else {
+        grid.insertBefore(cards[cards.length - 1], cards[0]);
+      }
+    }
+
+    function toggleMobileNav() {
+      const nav = document.getElementById('mobile-nav');
+      const btn = document.querySelector('[aria-controls="mobile-nav"]');
+      const isHidden = nav.hidden;
+      nav.hidden = !isHidden;
+      if (btn) btn.setAttribute('aria-expanded', String(isHidden));
+    }
+
+    let toastTimer;
+    function showCvToast() {
+      const toast = document.getElementById('cv-toast');
+      toast.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { toast.hidden = true; }, 3500);
+    }
+  </script>
+
+
+
+</body></html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TAITAIN. — Thai Thanh Tuan | Business, Technology, Product &amp; AI</title>
+    <meta
+      name="description"
+      content="Portfolio of Thai Thanh Tuan (Taitain) across software development, consulting, business analysis, product ownership, project delivery, and AI automation."
+    />
+    <meta name="author" content="Thai Thanh Tuan" />
+    <meta name="theme-color" content="#F8FAFC" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0B1120" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="./assets/branding/favicon.svg" />
+    <meta property="og:site_name" content="TAITAIN." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="TAITAIN. — Thai Thanh Tuan | Business, Technology, Product &amp; AI" />
+    <meta
+      property="og:description"
+      content="Bridging Business, Technology &amp; Product. Explore case studies across system integration, e-commerce, enterprise systems, and AI workflows."
+    />
+    <meta property="og:image" content="./assets/branding/og-default.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TAITAIN. — Thai Thanh Tuan | Business, Technology, Product &amp; AI" />
+    <meta
+      name="twitter:description"
+      content="Bridging Business, Technology &amp; Product. Case studies across system integration, e-commerce, enterprise systems, and AI workflows."
+    />
+    <meta name="twitter:image" content="./assets/branding/og-default.svg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Thai Thanh Tuan",
+        "alternateName": "Taitain",
+        "description": "Multidisciplinary professional bridging software development, technology consulting, business analysis, product ownership, project delivery, and AI-powered automation.",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "HUTECH University"
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('taitain-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-canvas text-ink font-body antialiased selection:bg-primary/25 selection:text-ink">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

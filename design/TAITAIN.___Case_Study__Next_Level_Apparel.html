@@ -1,0 +1,824 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Next Level Apparel — Case Study | TAITAIN.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="12a6440cac8432a1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#2F81F7',
+        'cta-blue': '#1574E9',
+        'on-cta-blue': '#070707',
+        'success': '#3FB950',
+        'warning': '#D29922',
+        'light-primary': '#0059BA',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0D71E6',
+        'light-on-primary-container': '#FEFCFF',
+        'light-secondary': '#465E8C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B1C9FE',
+        'light-on-secondary-container': '#3C5482',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#181C23',
+        'light-surface': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FD',
+        'light-surface-container': '#ECEDF8',
+        'light-surface-container-high': '#E6E8F2',
+        'light-surface-container-highest': '#E0E2EC',
+        'light-on-surface': '#181C23',
+        'light-on-surface-variant': '#414754',
+        'light-outline': '#727785',
+        'light-outline-variant': '#C1C6D6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'dark-primary': '#ACC7FF',
+        'dark-on-primary': '#002F68',
+        'dark-primary-container': '#498FFF',
+        'dark-on-primary-container': '#001B42',
+        'dark-secondary': '#AEC7FB',
+        'dark-on-secondary': '#14305B',
+        'dark-secondary-container': '#2E4673',
+        'dark-on-secondary-container': '#9DB5E9',
+        'dark-background': '#10131A',
+        'dark-on-background': '#E0E2EC',
+        'dark-surface': '#10131A',
+        'dark-surface-container-lowest': '#0B0E15',
+        'dark-surface-container-low': '#181C23',
+        'dark-surface-container': '#1D2027',
+        'dark-surface-container-high': '#272A31',
+        'dark-surface-container-highest': '#32353C',
+        'dark-on-surface': '#E0E2EC',
+        'dark-on-surface-variant': '#C1C6D6',
+        'dark-outline': '#8B909F',
+        'dark-outline-variant': '#414754',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.7px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-xs': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- GLOBAL NAVIGATION (Shell parity with Homepage V2.1 & Projects) -->
+    <header class="sticky top-0 z-40 bg-dark-surface border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../home-v2-1/TaitainPortfolioV2_1.html#home" class="font-display text-title-lg tracking-tight text-dark-on-surface flex items-center gap-gutter-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue rounded-sm">
+          <span data-design-text-token="title-lg">TAITAIN<span class="text-electric-blue">.</span></span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../home-v2-1/TaitainPortfolioV2_1.html#home" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">Home</a>
+          <a href="../home-v2-1/TaitainPortfolioV2_1.html#about" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">About</a>
+          <a href="../projects/TaitainProjects.html" class="font-label text-label-lg text-dark-primary transition-colors duration-state-change ease-state-change">Projects</a>
+          <a href="../home-v2-1/TaitainPortfolioV2_1.html#ai-automation" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">AI &amp; Automation</a>
+          <a href="../home-v2-1/TaitainPortfolioV2_1.html#experience" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">Experience</a>
+          <a href="../home-v2-1/TaitainPortfolioV2_1.html#contact" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="showCvToast()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Download CV</span>
+          </button>
+
+          <button type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav" onclick="toggleMobileNav()" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface hover:border-electric-blue">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" aria-label="Mobile Navigation" hidden class="md:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="../home-v2-1/TaitainPortfolioV2_1.html#home" onclick="toggleMobileNav()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">Home</a>
+        <a href="../home-v2-1/TaitainPortfolioV2_1.html#about" onclick="toggleMobileNav()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">About</a>
+        <a href="../projects/TaitainProjects.html" onclick="toggleMobileNav()" class="font-label text-label-lg text-dark-primary py-gutter-xs">Projects</a>
+        <a href="../home-v2-1/TaitainPortfolioV2_1.html#ai-automation" onclick="toggleMobileNav()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">AI &amp; Automation</a>
+        <a href="../home-v2-1/TaitainPortfolioV2_1.html#experience" onclick="toggleMobileNav()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">Experience</a>
+        <a href="../home-v2-1/TaitainPortfolioV2_1.html#contact" onclick="toggleMobileNav()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">Contact</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- BREADCRUMB & BACK TO PROJECTS -->
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-gutter-lg pb-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-gutter-xs font-mono text-label-sm text-dark-on-surface-variant">
+          <a href="../projects/TaitainProjects.html" class="hover:text-dark-primary">Projects</a>
+          <span aria-hidden="true">/</span>
+          <a href="../projects/TaitainProjects.html" class="hover:text-dark-primary">System Integration</a>
+          <span aria-hidden="true">/</span>
+          <span class="text-dark-on-surface">Next Level Apparel</span>
+        </nav>
+
+        <a href="../projects/TaitainProjects.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:text-electric-blue">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span>Back to Projects</span>
+        </a>
+      </div>
+
+      <!-- 4. PROJECT HERO -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div class="flex flex-col gap-gutter-xl">
+          <!-- Header & Brand Slots -->
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface-variant">[Next Level Apparel Logo]</span>
+              <span class="font-mono text-label-sm text-dark-primary uppercase">System Integration &amp; Technical Consulting</span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface max-w-5xl text-balance">Shopify &amp; Microsoft Dynamics 365 F&amp;O Integration</h1>
+
+            <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+              Data synchronization between Shopify and Microsoft Dynamics 365 Finance &amp; Operations.
+            </p>
+
+            <!-- Relevant System & Company Logo Slots -->
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container-low font-mono text-label-sm text-dark-on-surface">[Logo] Shopify</span>
+              <span class="material-symbols-outlined text-title-md text-electric-blue" aria-hidden="true">sync_alt</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container-low font-mono text-label-sm text-dark-on-surface">[Logo] Microsoft Dynamics 365 F&amp;O</span>
+              <span class="px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container-low font-mono text-label-sm text-dark-on-surface-variant">[Logo] Beehexa Corporation</span>
+            </div>
+          </div>
+
+          <!-- Project Metadata Grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-md bg-dark-surface-container-low rounded-lg p-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-dark-on-surface-variant uppercase">Client</span>
+              <span class="font-title text-title-md text-dark-on-surface">Next Level Apparel</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-dark-on-surface-variant uppercase">Country</span>
+              <span class="font-title text-title-md text-dark-on-surface">United States</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-dark-on-surface-variant uppercase">Company</span>
+              <span class="font-title text-title-md text-dark-on-surface">Beehexa Corporation</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-dark-on-surface-variant uppercase">Role</span>
+              <span class="font-title text-title-md text-dark-primary">IT Consultant &amp; Developer</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-dark-on-surface-variant uppercase">Period</span>
+              <span class="font-title text-title-md text-dark-on-surface">Feb 2024 – May 2025</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-dark-on-surface-variant uppercase">Category</span>
+              <span class="font-title text-title-md text-dark-on-surface">System Integration</span>
+            </div>
+          </div>
+
+          <!-- Large Editorial Cover Image -->
+          <div class="relative aspect-video rounded-lg overflow-hidden bg-dark-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB0DfmmDuahKJpOtrUIK_n5p0cyBoH-N73lAq876i5oLXcIEFhh_DnRPiYjCkRs0_rAUSBr_E_1U88e9NKc-ZnJR90adQM3c0gNNUNYi-4RsdShAncHX6CZe58DZAFD1StZ48CJX4SjOjKtwxiULizrE7Wq9Wt8AgtjR0cBTJ9lwxHUKE8AZd_bT5Yx3Lxjfs4HafzS8iG8vxJVraDI0rk9uVSBDncZR3yLoiel9GsIrvR1OXIuSO4nLVHVtu7u4Q" alt="Illustrative cover visual for Next Level Apparel Shopify and Microsoft Dynamics 365 F&amp;O integration" class="w-full h-full object-cover" data-stitch-original-src="faf0861a0aa4e2bb===../../images/cover_nla_integration.jpg">
+            <span class="absolute bottom-gutter-md right-gutter-md px-gutter-md py-gutter-xs rounded-sm bg-dark-surface-container-lowest/90 font-mono text-label-sm text-dark-primary">Illustrative Cover Visual (Placeholder)</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CASE STUDY BODY (Sticky TOC Sidebar + Editorial Sections) -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- 5. CASE STUDY NAVIGATION (Sticky Desktop TOC + Mobile Expandable) -->
+          <aside class="lg:col-span-3 lg:sticky lg:top-28">
+            <!-- Mobile Expandable TOC -->
+            <div class="lg:hidden mb-gutter-lg bg-dark-surface-container-low rounded-lg p-gutter-md">
+              <button type="button" onclick="toggleMobileToc()" aria-expanded="false" aria-controls="mobile-toc-list" class="w-full flex items-center justify-between font-title text-title-md text-dark-on-surface">
+                <span>Case Study Sections</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </button>
+              <nav id="mobile-toc-list" hidden aria-label="Case Study Sections" class="mt-gutter-md flex flex-col gap-gutter-xs border-t border-dark-outline-variant pt-gutter-sm">
+                <a href="#overview" onclick="toggleMobileToc()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">Overview</a>
+                <a href="#challenges" onclick="toggleMobileToc()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">Challenges</a>
+                <a href="#role" onclick="toggleMobileToc()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">My Role</a>
+                <a href="#research" onclick="toggleMobileToc()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">Research</a>
+                <a href="#solution" onclick="toggleMobileToc()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">Solution</a>
+                <a href="#features" onclick="toggleMobileToc()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">Features &amp; Rules</a>
+                <a href="#delivery" onclick="toggleMobileToc()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">Delivery (Optional)</a>
+                <a href="#artifacts" onclick="toggleMobileToc()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">Artifacts</a>
+                <a href="#outcomes" onclick="toggleMobileToc()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">Outcomes</a>
+                <a href="#learnings" onclick="toggleMobileToc()" class="font-label text-label-lg text-dark-on-surface-variant py-gutter-xs">Learnings</a>
+              </nav>
+            </div>
+
+            <!-- Desktop Sticky TOC -->
+            <nav aria-label="Case Study Contents" class="hidden lg:flex flex-col gap-gutter-xs bg-dark-surface-container-low rounded-lg p-gutter-lg">
+              <span class="font-mono text-label-sm text-dark-primary uppercase mb-gutter-xs">On This Page</span>
+              <a href="#overview" data-toc="overview" class="toc-link font-label text-label-lg text-dark-primary py-gutter-xs border-l-2 border-electric-blue pl-gutter-md">Overview</a>
+              <a href="#challenges" data-toc="challenges" class="toc-link font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface py-gutter-xs border-l-2 border-transparent pl-gutter-md">Challenges</a>
+              <a href="#role" data-toc="role" class="toc-link font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface py-gutter-xs border-l-2 border-transparent pl-gutter-md">My Role</a>
+              <a href="#research" data-toc="research" class="toc-link font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface py-gutter-xs border-l-2 border-transparent pl-gutter-md">Research</a>
+              <a href="#solution" data-toc="solution" class="toc-link font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface py-gutter-xs border-l-2 border-transparent pl-gutter-md">Solution</a>
+              <a href="#features" data-toc="features" class="toc-link font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface py-gutter-xs border-l-2 border-transparent pl-gutter-md">Features &amp; Rules</a>
+              <a href="#delivery" data-toc="delivery" class="toc-link font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface py-gutter-xs border-l-2 border-transparent pl-gutter-md">Delivery (Optional)</a>
+              <a href="#artifacts" data-toc="artifacts" class="toc-link font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface py-gutter-xs border-l-2 border-transparent pl-gutter-md">Artifacts</a>
+              <a href="#outcomes" data-toc="outcomes" class="toc-link font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface py-gutter-xs border-l-2 border-transparent pl-gutter-md">Outcomes</a>
+              <a href="#learnings" data-toc="learnings" class="toc-link font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface py-gutter-xs border-l-2 border-transparent pl-gutter-md">Learnings</a>
+            </nav>
+          </aside>
+
+          <!-- EDITORIAL CONTENT COLUMN -->
+          <div class="lg:col-span-9 flex flex-col gap-section">
+
+            <!-- 6. PROJECT OVERVIEW -->
+            <section id="overview" class="scroll-mt-28 flex flex-col gap-gutter-lg">
+              <div>
+                <span class="font-mono text-label-sm text-dark-primary uppercase">01 · Overview</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs">Project Overview</h2>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+                  <h3 class="font-title text-title-md text-dark-on-surface">Project Scope</h3>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                    Data synchronization between Shopify and Microsoft Dynamics 365 Finance &amp; Operations for Next Level Apparel (United States), delivered during tenure at Beehexa Corporation (February 2024 – May 2025).
+                  </p>
+                </div>
+
+                <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+                  <h3 class="font-title text-title-md text-dark-on-surface">Existing Systems</h3>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                    Shopify (digital commerce platform) and Microsoft Dynamics 365 Finance &amp; Operations (enterprise ERP).
+                  </p>
+                </div>
+
+                <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+                  <h3 class="font-title text-title-md text-dark-on-surface">Project Context &amp; Objectives</h3>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                    [Editable placeholder: Add confirmed business context and non-confidential integration objectives here.]
+                  </p>
+                </div>
+
+                <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+                  <h3 class="font-title text-title-md text-dark-on-surface">Relevant Stakeholders</h3>
+                  <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                    [Editable placeholder: Client technical/operations stakeholders, Beehexa consulting &amp; engineering team.]
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- 7. BUSINESS CHALLENGES -->
+            <section id="challenges" class="scroll-mt-28 flex flex-col gap-gutter-lg">
+              <div>
+                <span class="font-mono text-label-sm text-dark-primary uppercase">02 · Challenges</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs">Business &amp; Technical Challenges</h2>
+                <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs">Editable placeholders — replace with confirmed non-confidential challenges.</p>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                <article class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+                  <h3 class="font-title text-title-lg text-dark-on-surface">[Challenge 1: Cross-System Data Alignment]</h3>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-mono text-label-sm text-dark-primary">Problem Description</span>
+                    <p class="font-body text-body-md text-dark-on-surface-variant">[Editable placeholder: Describe data structure differences between e-commerce and ERP entities.]</p>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-mono text-label-sm text-dark-primary">Business Impact &amp; Technical Considerations</span>
+                    <p class="font-body text-body-md text-dark-on-surface-variant">[Editable placeholder: Operational impact and API/schema constraints.]</p>
+                  </div>
+                </article>
+
+                <article class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+                  <h3 class="font-title text-title-lg text-dark-on-surface">[Challenge 2: Platform API &amp; Workflow Constraints]</h3>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-mono text-label-sm text-dark-primary">Problem Description</span>
+                    <p class="font-body text-body-md text-dark-on-surface-variant">[Editable placeholder: Describe confirmed API behavior, rate limits, or synchronization edge cases.]</p>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-mono text-label-sm text-dark-primary">Business Impact &amp; Technical Considerations</span>
+                    <p class="font-body text-body-md text-dark-on-surface-variant">[Editable placeholder: Error handling, retry considerations, and stakeholder alignment.]</p>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <!-- 8. MY ROLE & RESPONSIBILITIES -->
+            <section id="role" class="scroll-mt-28 flex flex-col gap-gutter-lg">
+              <div>
+                <span class="font-mono text-label-sm text-dark-primary uppercase">03 · My Role</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs">Role &amp; Personal Contributions</h2>
+                <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs">
+                  Official Role: <span class="text-dark-on-surface font-medium">IT Consultant &amp; Developer</span> (Beehexa Corporation). Only applicable responsibility categories are displayed.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+                <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-dark-on-surface">Technical &amp; System Analysis</span>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">Analyzed Shopify and Dynamics 365 F&amp;O system capabilities and data structures.</p>
+                </div>
+                <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-dark-on-surface">Technology Consulting</span>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">Advised on technical feasibility and integration options across both platforms.</p>
+                </div>
+                <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-dark-on-surface">API Research &amp; Integration</span>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">Researched API endpoints, payloads, and developed integration connectors.</p>
+                </div>
+                <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-dark-on-surface">Solution Design</span>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">Contributed to conceptual integration design and data mapping logic.</p>
+                </div>
+                <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-dark-on-surface">Implementation Support</span>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">Supported development, debugging, and configuration tasks.</p>
+                </div>
+                <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-dark-on-surface">Testing &amp; Validation</span>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">Validated payload behavior and integration edge cases prior to handoff.</p>
+                </div>
+              </div>
+
+              <div class="bg-dark-surface-container rounded-lg p-gutter-lg border border-electric-blue flex flex-col gap-gutter-sm">
+                <span class="font-mono text-label-sm text-dark-primary uppercase">Personal Contributions vs. Team Scope</span>
+                <p class="font-body text-body-md text-dark-on-surface text-pretty">
+                  [Editable placeholder: Detail your specific personal decisions, modules researched, or technical obstacles resolved independently within the broader Beehexa delivery team.]
+                </p>
+              </div>
+            </section>
+
+            <!-- 9. RESEARCH & DISCOVERY -->
+            <section id="research" class="scroll-mt-28 flex flex-col gap-gutter-lg">
+              <div>
+                <span class="font-mono text-label-sm text-dark-primary uppercase">04 · Research &amp; Discovery</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs">System &amp; API Discovery</h2>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+                  <h3 class="font-title text-title-md text-dark-on-surface">Discovery Focus Areas</h3>
+                  <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-dark-on-surface-variant list-disc pl-gutter-lg">
+                    <li>Existing system analysis (Shopify &amp; Dynamics 365 F&amp;O)</li>
+                    <li>API research &amp; technical feasibility assessment</li>
+                    <li>[Placeholder: AS-IS process &amp; stakeholder requirement notes]</li>
+                    <li>[Placeholder: Data analysis &amp; risk identification]</li>
+                  </ul>
+                </div>
+
+                <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md border border-dashed border-dark-outline-variant">
+                  <div class="flex items-center justify-between">
+                    <span class="font-mono text-label-sm text-dark-primary">Evidence Slot</span>
+                    <span class="font-mono text-label-sm text-dark-on-surface-variant">Replaceable Image</span>
+                  </div>
+                  <div class="py-gutter-xl text-center flex flex-col items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-headline-md text-dark-primary" aria-hidden="true">schema</span>
+                    <p class="font-title text-title-md text-dark-on-surface">API Research &amp; Data Mapping Evidence</p>
+                    <p class="font-mono text-label-sm text-dark-on-surface-variant">Insert sanitized research diagram or schema notes</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- 10. SOLUTION DESIGN (Conceptual Connection + Fullscreen Preview) -->
+            <section id="solution" class="scroll-mt-28 flex flex-col gap-gutter-lg">
+              <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+                <div>
+                  <span class="font-mono text-label-sm text-dark-primary uppercase">05 · Solution Design</span>
+                  <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs">Conceptual Integration Overview</h2>
+                </div>
+                <button type="button" onclick="openFullscreenDiagram()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high font-label text-label-lg">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">fullscreen</span>
+                  <span>Fullscreen Preview</span>
+                </button>
+              </div>
+
+              <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-label-sm text-dark-primary">Illustrative Conceptual Connection (Placeholder)</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant">No unconfirmed sync directions implied</span>
+                </div>
+
+                <!-- Conceptual Diagram -->
+                <div class="bg-dark-surface-container-lowest rounded-md p-gutter-xl grid grid-cols-1 md:grid-cols-3 items-center gap-gutter-lg text-center">
+                  <div class="bg-dark-surface-container rounded-md p-gutter-lg flex flex-col items-center gap-gutter-sm">
+                    <span class="font-mono text-label-sm text-dark-primary">[Shopify Logo]</span>
+                    <h3 class="font-title text-title-lg text-dark-on-surface">Shopify</h3>
+                    <p class="font-body text-body-md text-dark-on-surface-variant">Digital Commerce Platform</p>
+                  </div>
+
+                  <div class="flex flex-col items-center justify-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-headline-lg text-electric-blue" aria-hidden="true">sync_alt</span>
+                    <span class="font-mono text-label-sm text-dark-on-surface">Data Synchronization</span>
+                    <span class="font-mono text-label-sm text-dark-on-surface-variant">(Conceptual Bridge)</span>
+                  </div>
+
+                  <div class="bg-dark-surface-container rounded-md p-gutter-lg flex flex-col items-center gap-gutter-sm">
+                    <span class="font-mono text-label-sm text-dark-primary">[Dynamics 365 Logo]</span>
+                    <h3 class="font-title text-title-lg text-dark-on-surface">Microsoft Dynamics 365 F&amp;O</h3>
+                    <p class="font-body text-body-md text-dark-on-surface-variant">Enterprise ERP System</p>
+                  </div>
+                </div>
+
+                <p class="font-body text-body-md text-dark-on-surface-variant">
+                  Caption: Conceptual representation of data synchronization between Shopify and Microsoft Dynamics 365 Finance &amp; Operations. Replace with sanitized architecture, sequence, or data flow diagrams when available.
+                </p>
+              </div>
+            </section>
+
+            <!-- 11. KEY FEATURES & BUSINESS RULES -->
+            <section id="features" class="scroll-mt-28 flex flex-col gap-gutter-lg">
+              <div>
+                <span class="font-mono text-label-sm text-dark-primary uppercase">06 · Features &amp; Rules</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs">Key Features &amp; Integration Logic</h2>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-md text-dark-on-surface">Data Transformation &amp; Mapping</h3>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">[Editable placeholder: Document field-level mapping rules and schema normalization between systems.]</p>
+                </div>
+                <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-md text-dark-on-surface">Validation &amp; Exception Handling</h3>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">[Editable placeholder: Document payload validation checks, error logging, and retry policies.]</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- 12. PRODUCT & PROJECT DELIVERY (Optional Template Section) -->
+            <section id="delivery" class="scroll-mt-28 flex flex-col gap-gutter-lg">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant uppercase">07 · Delivery (Optional Template Block)</span>
+                  <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs">Product &amp; Project Delivery</h2>
+                </div>
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-label-sm text-dark-on-surface-variant">Optional — Hidden if N/A</span>
+              </div>
+
+              <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg border border-dashed border-dark-outline-variant">
+                <p class="font-body text-body-md text-dark-on-surface-variant">
+                  This optional reusable block is reserved for projects with confirmed Product Ownership or Project Management responsibilities (scope definition, product backlog, MVP planning, timeline milestones, stakeholder/vendor coordination, and UAT release). Left neutral here so unconfirmed PO/PM responsibilities are not assigned to this engagement.
+                </p>
+              </div>
+            </section>
+
+            <!-- 13. DELIVERABLES & ARTIFACTS -->
+            <section id="artifacts" class="scroll-mt-28 flex flex-col gap-gutter-lg">
+              <div>
+                <span class="font-mono text-label-sm text-dark-primary uppercase">08 · Deliverables &amp; Artifacts</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs">Project Artifact Gallery</h2>
+                <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs">Placeholders for sanitized project artifacts (confidential client documents excluded).</p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+                <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                  <div>
+                    <span class="font-mono text-label-sm text-dark-primary">API Documentation</span>
+                    <h3 class="font-title text-title-md text-dark-on-surface mt-gutter-xs">[API Research Notes]</h3>
+                    <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs">Placeholder for sanitized endpoint &amp; payload documentation.</p>
+                  </div>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant">Preview Placeholder</span>
+                </div>
+
+                <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                  <div>
+                    <span class="font-mono text-label-sm text-dark-primary">Data Mapping</span>
+                    <h3 class="font-title text-title-md text-dark-on-surface mt-gutter-xs">[Entity Mapping Sheet]</h3>
+                    <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs">Placeholder for Shopify to Dynamics 365 F&amp;O field mapping.</p>
+                  </div>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant">Preview Placeholder</span>
+                </div>
+
+                <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                  <div>
+                    <span class="font-mono text-label-sm text-dark-primary">Test Case</span>
+                    <h3 class="font-title text-title-md text-dark-on-surface mt-gutter-xs">[Integration Test Cases]</h3>
+                    <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs">Placeholder for validation scenarios and edge-case checks.</p>
+                  </div>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant">Preview Placeholder</span>
+                </div>
+              </div>
+            </section>
+
+            <!-- 14. AI ENABLEMENT (Hidden by default for projects without confirmed AI involvement) -->
+            <section id="ai-enablement" hidden class="scroll-mt-28 flex flex-col gap-gutter-lg">
+              <div>
+                <span class="font-mono text-label-sm text-dark-primary uppercase">AI Enablement</span>
+                <h2 class="font-headline text-headline-lg text-dark-on-surface mt-gutter-xs">AI &amp; Intelligent Automation</h2>
+              </div>
+              <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg">
+                <p class="font-body text-body-md text-dark-on-surface-variant">Optional AI enablement section (hidden when not applicable).</p>
+              </div>
+            </section>
+
+            <!-- 15. OUTCOMES & BUSINESS VALUE -->
+            <section id="outcomes" class="scroll-mt-28 flex flex-col gap-gutter-lg">
+              <div>
+                <span class="font-mono text-label-sm text-dark-primary uppercase">09 · Outcomes &amp; Value</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs">Outcomes &amp; Business Value</h2>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+                <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-dark-primary">Business Outcomes</span>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">[Editable placeholder: Insert verified business outcomes when available.]</p>
+                </div>
+                <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-dark-primary">Technical Outcomes</span>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">[Editable placeholder: Insert verified technical outcomes when available.]</p>
+                </div>
+                <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-dark-primary">Verified Metrics</span>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">[Editable placeholder: Add confirmed quantitative metrics only if verified.]</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- 16. KEY LEARNINGS -->
+            <section id="learnings" class="scroll-mt-28 flex flex-col gap-gutter-lg">
+              <div>
+                <span class="font-mono text-label-sm text-dark-primary uppercase">10 · Reflections</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface mt-gutter-xs">Key Learnings</h2>
+              </div>
+
+              <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg md:p-gutter-xl grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-md text-dark-on-surface">Technical &amp; System Insights</h3>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">[Editable placeholder: Reflections on working across Shopify and Microsoft Dynamics 365 Finance &amp; Operations.]</p>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-md text-dark-on-surface">Consulting &amp; Delivery Growth</h3>
+                  <p class="font-body text-body-md text-dark-on-surface-variant">[Editable placeholder: Lessons learned in technical consulting, requirement clarity, and cross-team communication.]</p>
+                </div>
+              </div>
+            </section>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 17. RELATED PROJECTS & PREV/NEXT NAVIGATION -->
+      <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-section border-t border-dark-outline-variant pt-section-sm">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <span class="font-mono text-label-sm text-dark-primary uppercase">Continue Exploring</span>
+            <h2 class="font-headline text-headline-md text-dark-on-surface mt-gutter-xs">Related Projects</h2>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <a href="../projects/TaitainProjects.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span>Previous: Elmich</span>
+            </a>
+            <a href="../projects/TaitainProjects.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high font-label text-label-lg">
+              <span>Next: Dapharco</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-dark-surface-container-low rounded-lg overflow-hidden flex flex-col justify-between hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+            <div>
+              <div class="aspect-video bg-dark-surface-container-lowest overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZrxjIj_x5n9ymW_iENgxNfp0uKAJMf26rIx6KUL85kui1HDWnMww09443-gQsJb3Ef5y9DvSwVDp1q2hArICnzxAIyf4wRRCgPvfNq73noCQwPI89GZtT8MwpLLy0JtWgCH1ZKloUtpMC0U6LsdeQHCwrQ5JB6f4LPlDaM6_rXhsJM335SWsN2lrnVVBpEgUvBvPcZusWnPO8uXEvz5KV1_rKrKKDGOgfzeYoyDCNV4vwY1Ic3tlITmXC-ZYZsBPgjA" alt="Elmich Sapo and Oracle NetSuite Integration" class="w-full h-full object-cover" data-stitch-original-src="93dac70206ea12d4===../../images/cover_elmich_integration.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant">[Elmich Logo]</span>
+                  <span class="font-mono text-label-sm text-dark-primary">System Integration</span>
+                </div>
+                <h3 class="font-title text-title-lg text-dark-on-surface mt-gutter-xs">Elmich — Sapo &amp; Oracle NetSuite</h3>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg">
+              <a href="../projects/TaitainProjects.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:text-electric-blue">
+                <span>View Case Study</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="bg-dark-surface-container-low rounded-lg overflow-hidden flex flex-col justify-between hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+            <div>
+              <div class="aspect-video bg-dark-surface-container-lowest overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCxjjSR8H3cmHCrGHsIkZn8ty8TnCtR4UlbeH1vQMPy7sAXJR_P0Li_YBZysZAQelSNH-cU_FejWPCAQ8XB-bO7WJrrlr5j0AqTPRy6ZID2lunE29jQCkNfdWZ5LlqWmniCextktRkpcNRR9stmW3_OjnM2mpR_IXiOPrRr_bqCbL7OweUGt3f7gQOs0GLRbiWyTJHEaccMPo4Fuh9dmW4sbKUTtl_uFDMgM4BcCznP-ncXFDu-aJU7zikJlDYZmahWna0" alt="Dapharco Sapo and ITG 3S ERP Integration" class="w-full h-full object-cover" data-stitch-original-src="4080c2c4226c94ed===../../images/cover_dapharco_integration.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant">[Dapharco Logo]</span>
+                  <span class="font-mono text-label-sm text-dark-primary">System Integration</span>
+                </div>
+                <h3 class="font-title text-title-lg text-dark-on-surface mt-gutter-xs">Dapharco — Sapo &amp; ITG 3S ERP</h3>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg">
+              <a href="../projects/TaitainProjects.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:text-electric-blue">
+                <span>View Case Study</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="bg-dark-surface-container-low rounded-lg overflow-hidden flex flex-col justify-between hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+            <div>
+              <div class="aspect-video bg-dark-surface-container-lowest overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmpHYKwCxLUWWprW4wmPE7EEFXJUHUK_e3jFBZZ7rlBTR99XAVO1x33ZRWW9K-V8wonQtUGsqGL8Sbkn_JsZqdARdK2wkwrnl2ePy4ROofYU5YoINTeCq7fN_wHwuz_Di3ELZBoWdgQPt-vBIHt-2mVlSqI_VfL1FU5rO0XPRGw2s-ltX67uM_dytDnDp7PuhlCqWC8FE-RevEOiB86v8d47SOO3MLS4DEGoBF9JQ3yROq1KaioOHz3F56NAEKyNl_9Q" alt="Mimone Shopline and SQL Account Integration" class="w-full h-full object-cover" data-stitch-original-src="49cfdfedb465c8af===../../images/cover_mimone_integration.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant">[Mimone Logo]</span>
+                  <span class="font-mono text-label-sm text-dark-primary">System Integration</span>
+                </div>
+                <h3 class="font-title text-title-lg text-dark-on-surface mt-gutter-xs">Mimone — Shopline &amp; SQL Account</h3>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg">
+              <a href="../projects/TaitainProjects.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:text-electric-blue">
+                <span>View Case Study</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER (Shell parity) -->
+    <footer class="border-t border-dark-outline-variant bg-dark-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <span class="font-display text-title-md text-dark-on-surface">TAITAIN<span class="text-electric-blue">.</span></span>
+          <span class="font-body text-body-md text-dark-on-surface-variant">Thai Thanh Tuan · Business, Technology, Product &amp; AI</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="../home-v2-1/TaitainPortfolioV2_1.html#home" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">Home</a>
+          <a href="../home-v2-1/TaitainPortfolioV2_1.html#about" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">About</a>
+          <a href="../projects/TaitainProjects.html" class="font-label text-label-lg text-dark-primary">Projects</a>
+          <a href="../home-v2-1/TaitainPortfolioV2_1.html#ai-automation" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">AI &amp; Automation</a>
+          <a href="../home-v2-1/TaitainPortfolioV2_1.html#experience" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">Experience</a>
+          <a href="../home-v2-1/TaitainPortfolioV2_1.html#contact" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Fullscreen Diagram Preview Modal -->
+  <div id="diagram-modal" role="dialog" aria-modal="true" aria-labelledby="diagram-modal-title" hidden class="fixed inset-0 z-50 bg-dark-surface-container-lowest/95 flex items-center justify-center p-gutter-md">
+    <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-lg max-w-5xl w-full p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-md">
+        <h3 id="diagram-modal-title" class="font-title text-title-lg text-dark-on-surface">Conceptual Integration Diagram (Illustrative Placeholder)</h3>
+        <button type="button" onclick="closeFullscreenDiagram()" aria-label="Close fullscreen preview" class="w-10 h-10 rounded bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="bg-dark-surface-container-lowest rounded-md p-gutter-xl grid grid-cols-1 md:grid-cols-3 items-center gap-gutter-lg text-center py-section-sm">
+        <div class="bg-dark-surface-container rounded-md p-gutter-xl">
+          <span class="font-mono text-label-sm text-dark-primary">[Shopify Logo]</span>
+          <p class="font-title text-title-lg text-dark-on-surface mt-gutter-xs">Shopify</p>
+        </div>
+        <div class="flex flex-col items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-display-lg text-electric-blue" aria-hidden="true">sync_alt</span>
+          <span class="font-mono text-label-sm text-dark-on-surface">Conceptual Data Synchronization</span>
+        </div>
+        <div class="bg-dark-surface-container rounded-md p-gutter-xl">
+          <span class="font-mono text-label-sm text-dark-primary">[Dynamics 365 Logo]</span>
+          <p class="font-title text-title-lg text-dark-on-surface mt-gutter-xs">Microsoft Dynamics 365 F&amp;O</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Placeholder Toast -->
+  <div id="cv-toast" role="status" aria-live="polite" hidden class="fixed bottom-gutter-lg right-gutter-lg z-50 bg-dark-surface-container border border-electric-blue rounded-md px-gutter-lg py-gutter-md flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">info</span>
+    <span class="font-label text-label-lg text-dark-on-surface">CV download placeholder — link your PDF resume file here.</span>
+  </div>
+
+  <script>
+    function openFullscreenDiagram() {
+      document.getElementById('diagram-modal').hidden = false;
+    }
+
+    function closeFullscreenDiagram() {
+      document.getElementById('diagram-modal').hidden = true;
+    }
+
+    function toggleMobileToc() {
+      const list = document.getElementById('mobile-toc-list');
+      const btn = document.querySelector('[aria-controls="mobile-toc-list"]');
+      const isHidden = list.hidden;
+      list.hidden = !isHidden;
+      if (btn) btn.setAttribute('aria-expanded', String(isHidden));
+    }
+
+    function toggleMobileNav() {
+      const nav = document.getElementById('mobile-nav');
+      const btn = document.querySelector('[aria-controls="mobile-nav"]');
+      const isHidden = nav.hidden;
+      nav.hidden = !isHidden;
+      if (btn) btn.setAttribute('aria-expanded', String(isHidden));
+    }
+
+    let toastTimer;
+    function showCvToast() {
+      const toast = document.getElementById('cv-toast');
+      toast.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { toast.hidden = true; }, 3500);
+    }
+
+    // ScrollSpy for Desktop TOC
+    const tocLinks = document.querySelectorAll('.toc-link');
+    const sections = Array.from(tocLinks).map(link => document.getElementById(link.dataset.toc)).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const scrollPos = window.scrollY + 160;
+      let currentId = sections[0]?.id;
+      for (const sec of sections) {
+        if (sec.offsetTop <= scrollPos) currentId = sec.id;
+      }
+      tocLinks.forEach(link => {
+        const active = link.dataset.toc === currentId;
+        link.className = active
+          ? 'toc-link font-label text-label-lg text-dark-primary py-gutter-xs border-l-2 border-electric-blue pl-gutter-md'
+          : 'toc-link font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface py-gutter-xs border-l-2 border-transparent pl-gutter-md';
+      });
+    }, { passive: true });
+  </script>
+
+
+
+</body></html>

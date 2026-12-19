@@ -1,0 +1,184 @@
+Build a complete, responsive personal portfolio website named TAITAIN. using the provided Google Stitch designs as the primary source of truth for the UI/UX.
+The portfolio represents Thai Thanh Tuan, a multidisciplinary professional with experience in technology consulting, software development, business analysis, product ownership, project management, and AI-powered automation.
+IMPLEMENTATION REQUIREMENTS
+
+
+Technology Stack
+
+
+React
+
+TypeScript
+
+Vite
+
+Tailwind CSS
+
+Reusable React components
+
+Lucide icons where appropriate
+
+
+Design Fidelity
+
+
+Preserve the original Stitch layouts and visual hierarchy.
+
+Maintain the dark charcoal theme and electric blue accents.
+
+Preserve typography, spacing, project visuals, cards, and navigation.
+
+Use the supplied mobile designs as responsive references.
+
+Do not redesign or simplify the existing portfolio.
+
+
+Website Structure Create a single cohesive website with the following pages:
+
+
+Homepage
+
+About Me
+
+Projects & Case Studies
+
+Dynamic Individual Case Study
+
+Professional Experience
+
+AI & Intelligent Automation
+Contact should be a shared section rather than a separate page.
+
+
+Reusable Components Create shared components for:
+
+
+Header and navigation
+
+Footer
+
+Project cards
+
+Client and technology logos
+
+Capability cards
+
+Career timeline
+
+Testimonials
+
+Certifications
+
+Workflow diagrams
+
+Image and artifact galleries
+
+Contact section
+
+
+Data-driven Architecture Separate portfolio content from UI components.
+Create centralized TypeScript data files for:
+
+
+Personal profile
+
+Projects
+
+Professional experience
+
+Skills and technologies
+
+Education
+
+Certifications
+
+Testimonials
+
+AI solutions
+Allow future content updates without redesigning the website.
+Use one reusable case study template driven by project data rather than creating a separate hardcoded page for every project.
+
+
+Functional Requirements
+
+
+Working navigation between pages
+
+Mobile navigation menu
+
+Project search and category filtering
+
+Dynamic project count
+
+Individual case study navigation
+
+Related project links
+
+Image and diagram previews
+
+Testimonials navigation
+
+Download CV functionality when the CV file is available
+
+
+Assets
+
+
+Preserve all provided Stitch images.
+
+Support replaceable local image assets.
+
+Provide dedicated slots for official client, company, system, and technology logos.
+
+Support personal photos, certificates, and project artifacts.
+
+Do not fabricate missing logos or professional evidence.
+
+
+Deployment Requirements
+
+
+The website must be fully static and compatible with GitHub Pages.
+
+Use GitHub Pages-compatible routing, preferably HashRouter.
+
+Configure asset paths to support repository-based hosting.
+
+No backend.
+
+No database.
+
+No authentication.
+
+No paid external services.
+
+No Gemini API integration or API keys required at runtime.
+
+
+Content Integrity
+
+
+All website content must be in English.
+
+Preserve the professional information supplied in the Stitch designs.
+
+Do not invent professional experience, client relationships, testimonials, project outcomes, or technical implementations.
+
+Keep unverified content in editable data files and hide incomplete optional sections from the public interface.
+
+
+Development Quality
+
+
+Use a clean, maintainable folder structure.
+
+Avoid duplicated components and hardcoded content.
+
+Ensure responsive desktop, tablet, and mobile layouts.
+
+Ensure accessible navigation and readable typography.
+
+Include a README with local development, content editing, build, and deployment instructions.
+Start by establishing the project architecture, shared design system, routing, centralized data structure, and initial implementation of the supplied screens.
+Build all supplied screens as parts of one website, not as separate applications.
+The existing Google Stitch designs must remain the primary visual reference throughout development. You can hotlink images from the html

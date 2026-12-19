@@ -1,0 +1,657 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TAITAIN. — Homepage Mobile | Thai Thanh Tuan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="12a6440cac8432a1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#2F81F7',
+        'cta-blue': '#1574E9',
+        'on-cta-blue': '#070707',
+        'success': '#3FB950',
+        'warning': '#D29922',
+        'light-primary': '#0059BA',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0D71E6',
+        'light-on-primary-container': '#FEFCFF',
+        'light-secondary': '#465E8C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B1C9FE',
+        'light-on-secondary-container': '#3C5482',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#181C23',
+        'light-surface': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FD',
+        'light-surface-container': '#ECEDF8',
+        'light-surface-container-high': '#E6E8F2',
+        'light-surface-container-highest': '#E0E2EC',
+        'light-on-surface': '#181C23',
+        'light-on-surface-variant': '#414754',
+        'light-outline': '#727785',
+        'light-outline-variant': '#C1C6D6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'dark-primary': '#ACC7FF',
+        'dark-on-primary': '#002F68',
+        'dark-primary-container': '#498FFF',
+        'dark-on-primary-container': '#001B42',
+        'dark-secondary': '#AEC7FB',
+        'dark-on-secondary': '#14305B',
+        'dark-secondary-container': '#2E4673',
+        'dark-on-secondary-container': '#9DB5E9',
+        'dark-background': '#10131A',
+        'dark-on-background': '#E0E2EC',
+        'dark-surface': '#10131A',
+        'dark-surface-container-lowest': '#0B0E15',
+        'dark-surface-container-low': '#181C23',
+        'dark-surface-container': '#1D2027',
+        'dark-surface-container-high': '#272A31',
+        'dark-surface-container-highest': '#32353C',
+        'dark-on-surface': '#E0E2EC',
+        'dark-on-surface-variant': '#C1C6D6',
+        'dark-outline': '#8B909F',
+        'dark-outline-variant': '#414754',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.7px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-xs': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- COMPACT MOBILE NAVIGATION BAR -->
+    <header class="sticky top-0 z-40 bg-dark-surface border-b border-dark-outline-variant">
+      <div class="px-gutter-md h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="font-display text-title-lg tracking-tight text-dark-on-surface flex items-center min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue rounded-sm">
+          <span data-design-text-token="title-lg">TAITAIN<span class="text-electric-blue">.</span></span>
+        </a>
+
+        <button type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer" onclick="toggleDrawer()" class="inline-flex items-center justify-center w-11 h-11 rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface hover:border-electric-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric-blue">
+          <span id="menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Expandable Mobile Navigation Drawer -->
+      <nav id="mobile-drawer" aria-label="Mobile Navigation" hidden class="border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-md py-gutter-md flex flex-col gap-gutter-xs">
+        <a href="#home" onclick="toggleDrawer()" aria-current="page" class="min-h-[44px] flex items-center justify-between px-gutter-sm rounded-sm bg-dark-surface-container font-label text-label-lg text-dark-primary">
+          <span>Home</span>
+          <span class="font-mono text-mono-xs text-dark-primary">Active</span>
+        </a>
+        <a href="../about/TaitainAbout.html" onclick="toggleDrawer()" class="min-h-[44px] flex items-center px-gutter-sm rounded-sm font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">About</a>
+        <a href="../projects-mobile/TaitainProjectsMobile.html" onclick="toggleDrawer()" class="min-h-[44px] flex items-center px-gutter-sm rounded-sm font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">Projects</a>
+        <a href="../ai-automation/TaitainAiLab.html" onclick="toggleDrawer()" class="min-h-[44px] flex items-center px-gutter-sm rounded-sm font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">AI &amp; Automation</a>
+        <a href="../experience/TaitainExperience.html" onclick="toggleDrawer()" class="min-h-[44px] flex items-center px-gutter-sm rounded-sm font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">Experience</a>
+        <a href="#contact" onclick="toggleDrawer()" class="min-h-[44px] flex items-center px-gutter-sm rounded-sm font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface">Contact</a>
+        <div class="pt-gutter-sm mt-gutter-xs border-t border-dark-outline-variant">
+          <button type="button" onclick="showCvToast(); toggleDrawer();" class="w-full min-h-[44px] inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span>Download CV</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. HERO (Headline & intro first, actions, portrait below) -->
+      <section id="home" class="px-gutter-md py-section-sm flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-md">
+          <span class="font-mono text-label-sm text-dark-primary uppercase" data-design-text-token="label-sm">Thai Thanh Tuan (Taitain)</span>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-dark-on-surface text-balance">Bridging Business, Technology &amp; Product.</h1>
+          <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+            A multidisciplinary professional combining software development, technology consulting, business analysis, product ownership, project delivery, and AI-driven solutions to transform complex challenges into practical digital products.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <a href="#projects" class="min-h-[44px] inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+            <span>Explore My Work</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+          </a>
+          <button type="button" onclick="showCvToast()" class="min-h-[44px] inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span>Download CV</span>
+          </button>
+        </div>
+
+        <!-- Portrait below introduction -->
+        <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="aspect-[4/3] rounded-md bg-dark-surface-container-lowest border border-dashed border-dark-outline-variant flex flex-col items-center justify-center p-gutter-md text-center gap-gutter-xs">
+            <div class="w-12 h-12 rounded-full bg-dark-surface-container flex items-center justify-center text-dark-primary">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+            </div>
+            <p class="font-title text-title-md text-dark-on-surface">Portrait Placeholder</p>
+            <p class="font-mono text-mono-xs text-dark-on-surface-variant">Replace with Thai Thanh Tuan&#39;s headshot</p>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-mono-xs text-dark-on-surface-variant">TAITAIN.</span>
+            <span class="font-mono text-mono-xs text-dark-primary">IT · MBA · AI</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. BRANDS & ORGANIZATIONS (2-column logo grid) -->
+      <section aria-labelledby="brands-heading" class="px-gutter-md py-section-sm border-y border-dark-outline-variant flex flex-col gap-gutter-md">
+        <div>
+          <span class="font-mono text-label-sm text-dark-primary uppercase">Selected Engagements</span>
+          <h2 id="brands-heading" class="font-headline text-headline-lg-mobile text-dark-on-surface mt-gutter-xs">Brands &amp; Organizations</h2>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center gap-gutter-xs text-center">
+            <div class="w-full h-9 rounded-sm bg-dark-surface-container flex items-center justify-center font-mono text-mono-xs text-dark-on-surface-variant">[LOGO]</div>
+            <span class="font-title text-title-md text-dark-on-surface">Abbott</span>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center gap-gutter-xs text-center">
+            <div class="w-full h-9 rounded-sm bg-dark-surface-container flex items-center justify-center font-mono text-mono-xs text-dark-on-surface-variant">[LOGO]</div>
+            <span class="font-title text-title-md text-dark-on-surface">Jollibee</span>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center gap-gutter-xs text-center">
+            <div class="w-full h-9 rounded-sm bg-dark-surface-container flex items-center justify-center font-mono text-mono-xs text-dark-on-surface-variant">[LOGO]</div>
+            <span class="font-title text-title-md text-dark-on-surface">La Vie</span>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center gap-gutter-xs text-center">
+            <div class="w-full h-9 rounded-sm bg-dark-surface-container flex items-center justify-center font-mono text-mono-xs text-dark-on-surface-variant">[LOGO]</div>
+            <span class="font-title text-title-md text-dark-on-surface">MMVN</span>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center gap-gutter-xs text-center">
+            <div class="w-full h-9 rounded-sm bg-dark-surface-container flex items-center justify-center font-mono text-mono-xs text-dark-on-surface-variant">[LOGO]</div>
+            <span class="font-title text-title-md text-dark-on-surface">Hoa Sen</span>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center gap-gutter-xs text-center">
+            <div class="w-full h-9 rounded-sm bg-dark-surface-container flex items-center justify-center font-mono text-mono-xs text-dark-on-surface-variant">[LOGO]</div>
+            <span class="font-title text-title-md text-dark-on-surface">Menas</span>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center gap-gutter-xs text-center">
+            <div class="w-full h-9 rounded-sm bg-dark-surface-container flex items-center justify-center font-mono text-mono-xs text-dark-on-surface-variant">[LOGO]</div>
+            <span class="font-title text-title-md text-dark-on-surface">Elmich</span>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center gap-gutter-xs text-center">
+            <div class="w-full h-9 rounded-sm bg-dark-surface-container flex items-center justify-center font-mono text-mono-xs text-dark-on-surface-variant">[LOGO]</div>
+            <span class="font-title text-title-md text-dark-on-surface">Next Level Apparel</span>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center gap-gutter-xs text-center">
+            <div class="w-full h-9 rounded-sm bg-dark-surface-container flex items-center justify-center font-mono text-mono-xs text-dark-on-surface-variant">[LOGO]</div>
+            <span class="font-title text-title-md text-dark-on-surface">Dapharco</span>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-md p-gutter-md flex flex-col items-center gap-gutter-xs text-center">
+            <div class="w-full h-9 rounded-sm bg-dark-surface-container flex items-center justify-center font-mono text-mono-xs text-dark-on-surface-variant">[LOGO]</div>
+            <span class="font-title text-title-md text-dark-on-surface">Mimone</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. ABOUT ME (Single-column + compact 2-column stats grid) -->
+      <section id="about" class="px-gutter-md py-section-sm flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-mono text-label-sm text-dark-primary uppercase">About Me</span>
+          <h2 class="font-headline text-headline-lg-mobile text-dark-on-surface text-balance">Beyond Requirements. Focused on Solutions.</h2>
+          <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+            Starting from software development, my path evolved through technology consulting, system integration, business analysis, product ownership, and project delivery. Today I also apply practical AI workflows and intelligent automation.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">corporate_fare</span>
+            <p class="font-title text-title-lg text-dark-on-surface tabular-nums">4 Organizations</p>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Engineering to enterprise delivery.</p>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">workspaces</span>
+            <p class="font-title text-title-lg text-dark-on-surface tabular-nums">10+ Projects</p>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Integrations, commerce &amp; AI.</p>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">workspace_premium</span>
+            <p class="font-title text-title-lg text-dark-on-surface tabular-nums">3 NetSuite Certs</p>
+            <p class="font-body text-body-md text-dark-on-surface-variant">AI, BI &amp; Financial modules.</p>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">school</span>
+            <p class="font-title text-title-lg text-dark-on-surface">IT &amp; MBA</p>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Technical + business degree.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. FIVE PILLARS OF CAPABILITY (Vertically stacked) -->
+      <section aria-labelledby="pillars-heading" class="px-gutter-md pb-section-sm flex flex-col gap-gutter-md">
+        <div>
+          <span class="font-mono text-label-sm text-dark-primary uppercase">Professional Expertise</span>
+          <h2 id="pillars-heading" class="font-headline text-headline-lg-mobile text-dark-on-surface mt-gutter-xs">Five Pillars of Capability</h2>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-xs text-dark-primary uppercase">Technology</span>
+              <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">terminal</span>
+            </div>
+            <h3 class="font-title text-title-md text-dark-on-surface">Technical &amp; System Analysis</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant">System research, APIs (REST, GraphQL, SOAP), middleware, data mapping, and SQL.</p>
+          </div>
+
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-xs text-dark-primary uppercase">Business</span>
+              <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">business_center</span>
+            </div>
+            <h3 class="font-title text-title-md text-dark-on-surface">Business Analysis &amp; Consulting</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Requirement elicitation, BRD/FRD/SRS specs, process modeling, and client consulting.</p>
+          </div>
+
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-xs text-dark-primary uppercase">Product</span>
+              <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">layers</span>
+            </div>
+            <h3 class="font-title text-title-md text-dark-on-surface">Product Ownership</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant">MVP definition, feature prioritization, UX prototyping, and backlog alignment.</p>
+          </div>
+
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-xs text-dark-primary uppercase">Delivery</span>
+              <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">rocket_launch</span>
+            </div>
+            <h3 class="font-title text-title-md text-dark-on-surface">Project Management &amp; Delivery</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Cross-functional coordination, QA/UAT alignment, vendor tracking, and rollout.</p>
+          </div>
+
+          <div class="bg-dark-surface-container-low border border-electric-blue rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-xs text-electric-blue uppercase">AI &amp; Automation</span>
+              <span class="material-symbols-outlined text-title-md text-electric-blue" aria-hidden="true">auto_awesome</span>
+            </div>
+            <h3 class="font-title text-title-md text-dark-on-surface">AI Enablement &amp; Intelligent Automation</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant">AI-assisted analysis, documentation, UI/UX design, n8n workflows, and knowledge assistants.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. FEATURED CASE STUDIES (Horizontally scrollable filters + single-column cards) -->
+      <section id="projects" class="px-gutter-md pb-section-sm flex flex-col gap-gutter-md">
+        <div>
+          <span class="font-mono text-label-sm text-dark-primary uppercase">Selected Work</span>
+          <h2 class="font-headline text-headline-lg-mobile text-dark-on-surface mt-gutter-xs">Featured Case Studies</h2>
+        </div>
+
+        <!-- Horizontally scrollable category filter pills -->
+        <div class="flex items-center gap-gutter-xs overflow-x-auto no-scrollbar pb-gutter-xs" role="tablist" aria-label="Filter featured projects">
+          <button type="button" onclick="filterHomeProjects(&#39;all&#39;, this)" class="hp-pill shrink-0 min-h-[44px] px-gutter-md rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg">All</button>
+          <button type="button" onclick="filterHomeProjects(&#39;integration&#39;, this)" class="hp-pill shrink-0 min-h-[44px] px-gutter-md rounded-sm bg-dark-surface-container text-dark-on-surface-variant font-label text-label-lg">System Integration</button>
+          <button type="button" onclick="filterHomeProjects(&#39;ecommerce&#39;, this)" class="hp-pill shrink-0 min-h-[44px] px-gutter-md rounded-sm bg-dark-surface-container text-dark-on-surface-variant font-label text-label-lg">E-commerce</button>
+          <button type="button" onclick="filterHomeProjects(&#39;enterprise&#39;, this)" class="hp-pill shrink-0 min-h-[44px] px-gutter-md rounded-sm bg-dark-surface-container text-dark-on-surface-variant font-label text-label-lg">Enterprise</button>
+          <button type="button" onclick="filterHomeProjects(&#39;ai&#39;, this)" class="hp-pill shrink-0 min-h-[44px] px-gutter-md rounded-sm bg-dark-surface-container text-dark-primary font-label text-label-lg">AI &amp; Automation</button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <article data-cat="integration" class="hp-card bg-dark-surface-container-low rounded-lg overflow-hidden flex flex-col">
+            <div class="relative aspect-video bg-dark-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB0DfmmDuahKJpOtrUIK_n5p0cyBoH-N73lAq876i5oLXcIEFhh_DnRPiYjCkRs0_rAUSBr_E_1U88e9NKc-ZnJR90adQM3c0gNNUNYi-4RsdShAncHX6CZe58DZAFD1StZ48CJX4SjOjKtwxiULizrE7Wq9Wt8AgtjR0cBTJ9lwxHUKE8AZd_bT5Yx3Lxjfs4HafzS8iG8vxJVraDI0rk9uVSBDncZR3yLoiel9GsIrvR1OXIuSO4nLVHVtu7u4Q" alt="Next Level Apparel Shopify and Dynamics 365 F&amp;O integration preview" class="w-full h-full object-cover" data-stitch-original-src="faf0861a0aa4e2bb===../../images/cover_nla_integration.jpg">
+              <span class="absolute top-gutter-sm right-gutter-sm px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest/90 font-mono text-mono-xs text-dark-primary">Integration</span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-title text-title-md text-dark-on-surface">Next Level Apparel · US</span>
+                <span class="font-mono text-mono-xs text-dark-on-surface-variant">[NLA Logo]</span>
+              </div>
+              <h3 class="font-title text-title-lg text-dark-on-surface">Shopify &amp; Dynamics 365 F&amp;O Integration</h3>
+              <p class="font-mono text-mono-xs text-dark-on-surface-variant">IT Consultant &amp; Developer · Feb 2024 – May 2025</p>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Data synchronization between Shopify and Microsoft Dynamics 365 Finance &amp; Operations.</p>
+              <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-mono-xs text-dark-on-surface">[Logo] Shopify</span>
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-mono-xs text-dark-on-surface">[Logo] Dynamics 365 F&amp;O</span>
+              </div>
+              <a href="../case-study-mobile/NextLevelApparelCaseStudyMobile.html" class="min-h-[44px] inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary">
+                <span>View Case Study</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article data-cat="ecommerce" class="hp-card bg-dark-surface-container-low rounded-lg overflow-hidden flex flex-col">
+            <div class="relative aspect-video bg-dark-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBz-ModeJogtoSIpf3hrGEb9dfXwaKxX42VBpV1ATZtRUWJVJPyjTod453MpDk45OZBKfyMRao8nb4qLw2hdtzfVHB-p7qei7oRHRS7bKjILHxE0b8Mp42ZpLPL72Uft1tMsA7EG6StbFEPFv49KrLWXvIdIJkb0wSTBGddWfmMvFtn0jkm_bnhQzXoGidIA5YasZ3J8INFJUA9EDRO8DNckVVqerp7r73PtEEs9e4BH8bb4Dm5Z55hPjVBB1Jp2g" alt="Abbott multi-brand e-commerce preview" class="w-full h-full object-cover" data-stitch-original-src="ba0f97b9d75df4e7===../../images/cover_abbott_ecommerce.jpg">
+              <span class="absolute top-gutter-sm right-gutter-sm px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest/90 font-mono text-mono-xs text-dark-primary">E-commerce</span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-title text-title-md text-dark-on-surface">Abbott (5 Brands) · Vietnam</span>
+                <span class="font-mono text-mono-xs text-dark-on-surface-variant">[Abbott Logo]</span>
+              </div>
+              <h3 class="font-title text-title-lg text-dark-on-surface">Multi-Brand E-commerce Solutions</h3>
+              <p class="font-mono text-mono-xs text-dark-on-surface-variant">Lead Business Analyst · Magenest JSC</p>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Requirement elicitation, solution consulting, BRD/FRD specs, and Figma prototyping.</p>
+              <a href="../projects-mobile/TaitainProjectsMobile.html" class="min-h-[44px] inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary">
+                <span>View Case Study</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article data-cat="enterprise" class="hp-card bg-dark-surface-container-low rounded-lg overflow-hidden flex flex-col">
+            <div class="relative aspect-video bg-dark-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPisNnwMsgzFoeRrigCpcg9cz1Ob1QYLZStJ0aZNSu9g6ccWjy95nZXOD8ZH2nzfunUYVnEnOq1Ye99xwsg947ErCnHis111MygBv9Siwz9ietiCnJOUAGqOHOSP2_qe9P31GjnHbqPLGB5mGNVE9UgNpxngrjIYV_SJ_2foOYVbjB1z8yzW7Ps_6Vx4SLk-pnacAVYhozcZi4Ux4hTR19pTF39SKHx8vYatt7oAciEixOA5UZW8MBtaCR8S1aM2KgwEA" alt="Enterprise ERP and RFID production tracking preview" class="w-full h-full object-cover" data-stitch-original-src="ab6f22dd7d69f3b5===../../images/cover_enterprise_rfid_mfg.jpg">
+              <span class="absolute top-gutter-sm right-gutter-sm px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest/90 font-mono text-mono-xs text-dark-primary">Enterprise</span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-title text-title-md text-dark-on-surface">Un-Available Co., Ltd. · Vietnam</span>
+                <span class="font-mono text-mono-xs text-dark-on-surface-variant">[Logo]</span>
+              </div>
+              <h3 class="font-title text-title-lg text-dark-on-surface">Enterprise ERP &amp; RFID Initiatives</h3>
+              <p class="font-mono text-mono-xs text-dark-on-surface-variant">Business Analyst · March 2026 – Present</p>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Enterprise ERP analysis, RFID production tracking, QC, WMS, and mobile initiatives.</p>
+              <a href="../projects-mobile/TaitainProjectsMobile.html" class="min-h-[44px] inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary">
+                <span>View Case Study</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article data-cat="ai" class="hp-card bg-dark-surface-container-low rounded-lg overflow-hidden flex flex-col">
+            <div class="relative aspect-video bg-dark-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDtXLnO1UqYWmz3O3tINri_V-rIv0t0yrYhQ9YxdS8VdC3LtDWF1s7kY7fmHeEPL67Ye3qrDQ9JnNwsyMVhdUWDDhckn-xJl1XMV-ndtqISMmN7c8QrDIkD01goYuzlyEY8qzV1w2Ynu4TW-IsWFDBHDbkImz1jRZm34Veeg8bz5rczkEBz9ccfbpwWYv3xapPcpSFE1wt6ChJEijyajYXB7OezE3EXsHoy9SsOl4LEJZ4wKMOeJa1FZ1ic2U-8W0HOidcS9Xs" alt="Enterprise AI Knowledge Assistant preview" class="w-full h-full object-cover" data-stitch-original-src="77041af5846708c2===../../images/cover_ai_knowledge_assistant.jpg">
+              <span class="absolute top-gutter-sm right-gutter-sm px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-lowest/90 font-mono text-mono-xs text-dark-primary">AI &amp; Automation</span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-title text-title-md text-dark-on-surface">TAITAIN AI Lab</span>
+                <span class="font-mono text-mono-xs text-dark-primary">AI Solution</span>
+              </div>
+              <h3 class="font-title text-title-lg text-dark-on-surface">Enterprise AI Knowledge &amp; QA Assistants</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Conversational operational Q&amp;A and n8n-powered AI-assisted testing workflows.</p>
+              <a href="../ai-automation/TaitainAiLab.html" class="min-h-[44px] inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary">
+                <span>Explore AI Lab</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 6. VERTICAL CAREER TIMELINE -->
+      <section id="experience" class="px-gutter-md pb-section-sm flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <span class="font-mono text-label-sm text-dark-primary uppercase">Career Journey</span>
+            <h2 class="font-headline text-headline-lg-mobile text-dark-on-surface mt-gutter-xs">Experience</h2>
+          </div>
+          <a href="../experience/TaitainExperience.html" class="min-h-[44px] inline-flex items-center font-label text-label-lg text-dark-primary">Full Timeline</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-xs text-dark-primary">March 2026 – Present</span>
+            <h3 class="font-title text-title-md text-dark-on-surface">Business Analyst · Un-Available Co., Ltd.</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Enterprise ERP, Product Ownership, Project Delivery, Vendor Coordination &amp; AI Enablement.</p>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-xs text-dark-primary">June 2025 – January 2026</span>
+            <h3 class="font-title text-title-md text-dark-on-surface">Business Analyst · Magenest JSC</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Technical BA, E-commerce Solutions, BRD/FRD/SRS, Figma Prototyping &amp; Client Consulting.</p>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-xs text-dark-primary">April 2023 – May 2025</span>
+            <h3 class="font-title text-title-md text-dark-on-surface">Developer &amp; Tech Consultant · Beehexa</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant">System Integration, REST/GraphQL/SOAP APIs, NetSuite RESTlet &amp; Middleware.</p>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-xs text-dark-on-surface-variant">July 2021 – January 2022</span>
+            <h3 class="font-title text-title-md text-dark-on-surface">Intern Developer · IT MWG</h3>
+            <p class="font-body text-body-md text-dark-on-surface-variant">Internal software development projects and foundational engineering workflows.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. TECHNOLOGY ECOSYSTEM (Wrapping Grids) -->
+      <section aria-labelledby="tech-heading" class="px-gutter-md pb-section-sm flex flex-col gap-gutter-md">
+        <div>
+          <span class="font-mono text-label-sm text-dark-primary uppercase">Platforms &amp; Tools</span>
+          <h2 id="tech-heading" class="font-headline text-headline-lg-mobile text-dark-on-surface mt-gutter-xs">Technology Ecosystem</h2>
+        </div>
+
+        <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-wrap gap-gutter-xs">
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-mono-xs text-dark-on-surface">Oracle NetSuite</span>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-mono-xs text-dark-on-surface">Dynamics 365 F&amp;O</span>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-mono-xs text-dark-on-surface">Infor SyteLine</span>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-mono-xs text-dark-on-surface">Shopify</span>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-mono-xs text-dark-on-surface">Magento</span>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-mono-xs text-dark-on-surface">Sapo</span>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-mono-xs text-dark-primary">REST · GraphQL · SOAP</span>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container font-mono text-mono-xs text-dark-primary">ChatGPT · NotebookLM · Stitch · n8n</span>
+        </div>
+      </section>
+
+      <!-- 8. EDUCATION & CERTIFICATIONS (Stacked vertically) -->
+      <section aria-labelledby="edu-heading" class="px-gutter-md pb-section-sm flex flex-col gap-gutter-md">
+        <div>
+          <span class="font-mono text-label-sm text-dark-primary uppercase">Academic &amp; Credentials</span>
+          <h2 id="edu-heading" class="font-headline text-headline-lg-mobile text-dark-on-surface mt-gutter-xs">Education &amp; Certifications</h2>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-xs text-dark-primary">HUTECH University</span>
+              <span class="font-mono text-mono-xs text-dark-primary">Graduation pending</span>
+            </div>
+            <h3 class="font-title text-title-md text-dark-on-surface">Master of Business Administration (MBA)</h3>
+            <p class="font-mono text-mono-xs text-dark-on-surface-variant">Started March 2024</p>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-xs text-dark-primary">HUTECH University</span>
+              <span class="font-mono text-mono-xs text-dark-primary">GPA: 3.48 / 4.0</span>
+            </div>
+            <h3 class="font-title text-title-md text-dark-on-surface">Information Technology</h3>
+            <p class="font-mono text-mono-xs text-dark-on-surface-variant">2018 – 2023</p>
+          </div>
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-xs text-dark-primary">Oracle NetSuite · December 2025</span>
+            <p class="font-body text-body-md text-dark-on-surface">AI Foundations Associate · BI &amp; Reporting Associate · Financial Associate</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. SWIPEABLE RECOMMENDATIONS (One primary card visible at a time) -->
+      <section aria-labelledby="rec-heading" class="px-gutter-md pb-section-sm flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <span class="font-mono text-label-sm text-dark-primary uppercase">Endorsements</span>
+            <h2 id="rec-heading" class="font-headline text-headline-lg-mobile text-dark-on-surface mt-gutter-xs">Recommendations</h2>
+          </div>
+          <span class="font-mono text-mono-xs text-dark-on-surface-variant">Swipe →</span>
+        </div>
+
+        <div class="flex gap-gutter-md overflow-x-auto snap-x snap-mandatory no-scrollbar pb-gutter-xs">
+          <article class="snap-center shrink-0 w-full bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-xs text-dark-primary">[Relationship: Manager / Lead]</span>
+              <p class="font-body text-body-md text-dark-on-surface-variant italic">&#34;[Editable recommendation placeholder — insert verified endorsement here.]&#34;</p>
+            </div>
+            <div class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-dark-outline-variant">
+              <div class="w-10 h-10 rounded-full bg-dark-surface-container flex items-center justify-center text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+              </div>
+              <div>
+                <p class="font-title text-title-md text-dark-on-surface">[Full Name]</p>
+                <p class="font-mono text-mono-xs text-dark-on-surface-variant">[Job Title] · [Company]</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="snap-center shrink-0 w-full bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-xs text-dark-primary">[Relationship: Client / Stakeholder]</span>
+              <p class="font-body text-body-md text-dark-on-surface-variant italic">&#34;[Editable recommendation placeholder — insert verified endorsement here.]&#34;</p>
+            </div>
+            <div class="flex items-center gap-gutter-sm pt-gutter-sm border-t border-dark-outline-variant">
+              <div class="w-10 h-10 rounded-full bg-dark-surface-container flex items-center justify-center text-dark-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+              </div>
+              <div>
+                <p class="font-title text-title-md text-dark-on-surface">[Full Name]</p>
+                <p class="font-mono text-mono-xs text-dark-on-surface-variant">[Job Title] · [Company]</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10. CONTACT (Single-column layout) -->
+      <section id="contact" class="px-gutter-md pb-section-sm">
+        <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <span class="font-mono text-label-sm text-dark-primary uppercase">Contact</span>
+          <h2 class="font-headline text-headline-lg-mobile text-dark-on-surface">Let&#39;s Build Something Meaningful.</h2>
+          <a href="mailto:your.email@domain.com" class="min-h-[44px] bg-dark-surface-container rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-lg text-dark-on-surface">[your.email@domain.com]</span>
+            <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">mail</span>
+          </a>
+          <a href="#contact" class="min-h-[44px] bg-dark-surface-container rounded-md p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-lg text-dark-on-surface">[linkedin.com/in/taitain]</span>
+            <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">north_east</span>
+          </a>
+          <button type="button" onclick="showCvToast()" class="w-full min-h-[44px] inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span>Download CV</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- MOBILE FOOTER -->
+    <footer class="border-t border-dark-outline-variant bg-dark-surface px-gutter-md py-gutter-lg flex flex-col gap-gutter-sm">
+      <span class="font-display text-title-md text-dark-on-surface">TAITAIN<span class="text-electric-blue">.</span></span>
+      <span class="font-body text-body-md text-dark-on-surface-variant">Thai Thanh Tuan · Business, Technology, Product &amp; AI</span>
+    </footer>
+
+  </div>
+
+  <!-- Resume Placeholder Toast -->
+  <div id="cv-toast" role="status" aria-live="polite" hidden class="fixed bottom-gutter-md left-gutter-md right-gutter-md z-50 bg-dark-surface-container border border-electric-blue rounded-md px-gutter-md py-gutter-md flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">info</span>
+    <span class="font-label text-label-lg text-dark-on-surface">CV download placeholder — link your PDF resume file here.</span>
+  </div>
+
+  <script>
+    function toggleDrawer() {
+      const drawer = document.getElementById('mobile-drawer');
+      const btn = document.querySelector('[aria-controls="mobile-drawer"]');
+      const icon = document.getElementById('menu-icon');
+      const isHidden = drawer.hidden;
+      drawer.hidden = !isHidden;
+      if (btn) btn.setAttribute('aria-expanded', String(isHidden));
+      if (icon) icon.textContent = isHidden ? 'close' : 'menu';
+    }
+
+    function filterHomeProjects(cat, btn) {
+      document.querySelectorAll('.hp-pill').forEach(b => {
+        b.classList.remove('bg-light-primary', 'text-light-on-primary');
+        b.classList.add('bg-dark-surface-container', 'text-dark-on-surface-variant');
+      });
+      if (btn) {
+        btn.classList.remove('bg-dark-surface-container', 'text-dark-on-surface-variant');
+        btn.classList.add('bg-light-primary', 'text-light-on-primary');
+      }
+      document.querySelectorAll('.hp-card').forEach(card => {
+        card.hidden = !(cat === 'all' || card.dataset.cat === cat);
+      });
+    }
+
+    let toastTimer;
+    function showCvToast() {
+      const toast = document.getElementById('cv-toast');
+      toast.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { toast.hidden = true; }, 3500);
+    }
+  </script>
+
+
+
+</body></html>
