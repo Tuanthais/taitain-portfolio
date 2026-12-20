@@ -13,7 +13,7 @@ export const profileData: PersonalProfile = {
   heroHeadline: 'Bridging Business, Technology & Product.',
   heroDescription:
     'Turning complex business and technical challenges into practical digital solutions through technology, product thinking, and intelligent automation.',
-  portraitSrc: '',
+  portraitSrc: './assets/branding/profile.jpg',
   portraitAlt: "Portrait of Thai Thanh Tuan (Taitain)",
   portraitBadge: 'IT · MBA · AI',
   aboutHeadline: 'Beyond Requirements. Focused on Solutions.',
