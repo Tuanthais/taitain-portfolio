@@ -1,5 +1,4 @@
-import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, Download, Github, Globe, Linkedin, Mail } from 'lucide-react';
+import { ArrowUpRight, Download, Github, Globe, Linkedin, Mail, Phone, MessageCircle } from 'lucide-react';
 import { profileData } from '../data/profile';
 import { contactConfig, siteConfig } from '../data/siteConfig';
 import { isSafeExternalUrl } from '../lib/assetResolver';
@@ -22,13 +21,16 @@ export function ContactSection({
   const linkedInUrl = (contactConfig.linkedInUrl || profileData.contactLinkedInUrl || '').trim();
   const githubUrl = (contactConfig.githubUrl || '').trim();
   const websiteUrl = (contactConfig.websiteUrl || '').trim();
+  const phone = (contactConfig.phone || '').trim();
+  const zaloUrl = (contactConfig.zaloUrl || '').trim();
+  const hasPhone = phone.length > 0;
+  const hasZalo = isSafeExternalUrl(zaloUrl);
 
   const hasEmail = email.length > 0;
   const hasLinkedIn = isSafeExternalUrl(linkedInUrl);
   const hasGitHub = isSafeExternalUrl(githubUrl);
   const hasWebsite = isSafeExternalUrl(websiteUrl);
   const showCvAction = hasCv || siteConfig.caseStudyEditorialMode;
-  const hasAnyDirectContact = hasEmail || hasLinkedIn || hasGitHub || hasWebsite;
 
   return (
     <section
@@ -86,6 +88,28 @@ export function ContactSection({
                 </a>
               )}
 
+              {hasPhone && (
+                <a
+                  href={`tel:${phone}`}
+                  className="min-h-[56px] px-4 py-3 rounded-xl border border-border-subtle bg-surface-muted/60 hover:bg-surface hover:border-pillar-tech/60 transition-all flex items-center justify-between gap-3 group"
+                >
+                  <div className="flex items-center gap-3 min-w-0">
+                    <div className="w-10 h-10 rounded-lg bg-pillar-tech/12 text-pillar-tech flex items-center justify-center shrink-0">
+                      <Phone className="w-4 h-4" aria-hidden="true" />
+                    </div>
+                    <div className="min-w-0">
+                      <p className="font-mono text-[10px] uppercase tracking-wider text-ink-muted">
+                        Phone
+                      </p>
+                      <p className="text-sm font-semibold text-ink truncate">
+                        {contactConfig.phoneDisplay || phone}
+                      </p>
+                    </div>
+                  </div>
+                  <ArrowUpRight className="w-4 h-4 text-ink-muted shrink-0" />
+                </a>
+              )}
+              
               {hasLinkedIn && (
                 <a
                   href={linkedInUrl}
@@ -173,25 +197,6 @@ export function ContactSection({
                       Updated {contactConfig.cvLastUpdated}
                     </p>
                   )}
-                </div>
-              )}
-
-              {!hasAnyDirectContact && (
-                <div className="grid grid-cols-2 gap-3 pt-1">
-                  <Link
-                    to="/projects"
-                    className="min-h-[46px] px-4 rounded-xl border border-border-subtle bg-surface-muted/60 hover:bg-surface hover:border-primary/50 text-xs sm:text-sm font-semibold text-ink transition-colors inline-flex items-center justify-center gap-1.5"
-                  >
-                    <span>Explore Projects</span>
-                    <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-                  </Link>
-                  <Link
-                    to="/experience"
-                    className="min-h-[46px] px-4 rounded-xl border border-border-subtle bg-surface-muted/60 hover:bg-surface hover:border-primary/50 text-xs sm:text-sm font-semibold text-ink transition-colors inline-flex items-center justify-center gap-1.5"
-                  >
-                    <span>Experience</span>
-                    <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-                  </Link>
                 </div>
               )}
             </div>
