@@ -102,7 +102,7 @@ export const assetRegistry: AssetRecord[] = [
   {
     id: 'portrait-hero',
     type: 'portrait',
-    path: '',
+    path: 'assets/branding/profile.jpg',
     alt: 'Portrait of Thai Thanh Tuan',
     objectPosition: '50% 20%',
     verificationStatus: 'missing',
@@ -114,7 +114,7 @@ export const assetRegistry: AssetRecord[] = [
   {
     id: 'portrait-about',
     type: 'portrait',
-    path: '',
+    path: 'assets/branding/profile.jpg',
     alt: 'Professional portrait of Thai Thanh Tuan',
     objectPosition: '50% 20%',
     verificationStatus: 'missing',
