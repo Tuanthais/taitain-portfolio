@@ -42,14 +42,16 @@ export const siteConfig = {
 
 export const contactConfig = {
   /** Set verified contact email (e.g. 'name@domain.com'). Blank hides email action in public mode. */
-  email: '',
-  emailDisplay: '',
+  email: 'thaituan260900@gmail.com',
+  emailDisplay: 'thaituan260900@gmail.com',
   /** Set verified LinkedIn profile URL (https://www.linkedin.com/in/...). */
-  linkedInUrl: '',
-  linkedInDisplay: '',
+  linkedInUrl: 'https://www.linkedin.com/in/tuan-thai-thanh-22231426b/',
+  linkedInDisplay: 'Thai Thanh Tuan',
+  phone: '0909833497',
+  phoneDisplay: '0909 833 497',
   /** Set verified GitHub profile URL (https://github.com/...). */
-  githubUrl: '',
-  githubDisplay: '',
+  githubUrl: 'https://github.com/Tuanthais',
+  githubDisplay: 'Tuanthais',
   /** Optional personal website URL. */
   websiteUrl: '',
   websiteDisplay: '',
